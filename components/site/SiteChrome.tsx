@@ -62,7 +62,7 @@ export function SiteFooter({ config, currentPath }: { config: SiteConfig; curren
         {(config.footerGroups ?? []).map((group) => (
           <div key={group.title} className="ss-footer-group">
             <h3>{group.title}</h3>
-            <ul>
+            <ul className="ss-footer-links">
               {group.links.map((link) => (
                 <li key={link.href}>
                   <a href={link.href} {...liveHere(link.href, here)}>{link.label}</a>

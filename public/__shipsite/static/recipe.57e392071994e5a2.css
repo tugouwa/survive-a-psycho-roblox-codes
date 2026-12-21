@@ -153,7 +153,7 @@ figure.plate figcaption{padding:0;color:var(--muted);font-size:.85rem}
 
 /* Responsive */
 @media(max-width:900px){
-  .ss-cols{grid-template-columns:1fr}
+  .ss-cols,.ss-cols.single{grid-template-columns:1fr}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .ss-table th{display:none}
   .ss-table caption{display:block;padding:2px 12px 6px}
