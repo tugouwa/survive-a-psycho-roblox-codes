@@ -1,54 +1,71 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
-
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
-
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
-
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
+// The site's words, by key. Every sentence this site's own code writes for a
+// visitor — chrome labels, tool states, form words, aria-labels, captions —
+// comes from here; approved page copy lives in content/*.json. The site is
+// English-only, so every language resolves to the one string table.
+const en = {
+  // Chrome
+  skipToContent: "Skip to content",
+  navLabel: "Main navigation",
+  brandShort: "Survive a Psycho Codes",
+  navContact: "Contact",
+  footerNavLabel: "Footer",
+  // Codes board (the home tool)
+  searchLabel: "Search codes",
+  searchPlaceholder: "Search a code or reward…",
+  colCode: "Code",
+  colReward: "Reward",
+  colStatus: "Status",
+  filterLabel: "Show codes",
+  boardLabel: "Survive a Psycho codes board",
+  homeH1: "Survive a Psycho Codes",
+  tabAll: "All",
+  tabWorking: "Working",
+  tabExpired: "Expired",
+  tabCount: "{label} {count}",
+  copyLabel: "Copy",
+  copiedLabel: "Copied",
+  copiedAnnounce: "{code} copied to the clipboard.",
+  resultsAnnounce: "{visible} of {total} codes shown.",
+  noMatch: "No code matches that.",
+  showAllCodes: "Show all codes",
+  caseNote: "Codes are case-sensitive — copy them exactly.",
+  tableNote: "Codes are case-sensitive. Each one works once per account. Dead codes stay listed so you can tell expired from a typo.",
+  checkedStamp: "Checked {date}",
+  statusWorking: "Working",
+  statusExpired: "Expired",
+  statusUnconfirmed: "Unconfirmed",
+  // Home page drawn plates (fan art, not game art)
+  plateAlt: "Fan-made plate of a dark survival round: long coral light beams cutting through a dark corridor, drawn in the site's stamp style",
+  plateCaption: "Fan-made plate, not game art. Inside the round: the Psycho's hunting beam sweeps for the survivors, who hide or fight back until the timer runs out.",
+  closingTitle: "Ready for your free spins?",
+  closingBody: "Pick a code marked Working, copy it, and paste it in the game's Store — the whole loop takes under a minute.",
+  // Contact form (the contact-message tool)
+  formTitle: "Write to the owner",
+  kindLabel: "What is this about?",
+  kindBroken: "A broken code",
+  kindCorrection: "A correction or a new-code tip",
+  kindPrivacy: "A privacy request",
+  emailLabel: "Your email (if you want a reply)",
+  emailPlaceholder: "you@example.com",
+  messageLabel: "Your message",
+  messagePlaceholder: "Which code failed, what the table marked it as, what the game told you…",
+  sendLabel: "Send message",
+  sendingLabel: "Sending…",
+  sentOk: "Thanks — your message is in. The owner reads every message and answers by email when one is left.",
+  sentFail: "That did not go through. Check your connection and try again.",
+  errEmail: "That email does not look complete — check it or leave the field empty.",
+  errMessage: "Write a few words about the issue: which code, what the table marked it as.",
+  // Legal pages
+  lastUpdated: "Last updated {date}",
 };
 
-/** The strings of one language, the primary text filling any key it lacks. */
-export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
+export type UiStrings = typeof en;
+
+export function uiStringsFor(_language?: string): UiStrings {
+  return en;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+/** "Checked {date}" + { date: "December 21, 2026" } → "Checked December 21, 2026". */
+export function formatMessage(template: string, vars: Record<string, string | number> = {}): string {
+  return template.replace(/\{(\w+)\}/g, (whole, key: string) => (key in vars ? String(vars[key]) : whole));
 }

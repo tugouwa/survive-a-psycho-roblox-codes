@@ -1,34 +1,45 @@
 {
-  "title": "Privacy Policy",
-  "description": "What this site collects, what it never collects, where the work runs, and how to reach the owner about your data.",
+  "title": "Privacy Policy — Survive a Psycho Roblox Codes",
+  "description": "Privacy Policy for Survive a Psycho Roblox Codes: data practices, commitments, and how to reach the operator.",
   "h1": "Privacy Policy",
-  "heroText": "This page explains what data this site handles and what it deliberately does not.",
+  "heroText": "This page states the privacy policy for Survive a Psycho Roblox Codes. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "data-we-handle",
-      "title": "What the site handles",
-      "body": "You need no account and hand over no personal data to use the codes table. Messages you send through the contact form are kept only so they can be answered, and each carries whatever you chose to include.",
-      "items": [
-        {
-          "title": "What is never collected",
-          "body": "The site runs no advertising or tracking cookies, no sign-in, and no payment. The codes table does its work in your browser; nothing about your game account passes through this site, and none of its data is shared or sold."
-        }
-      ]
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "retention-rights",
-      "title": "Retention and your rights",
-      "body": "Contact-form messages are kept only as long as they are useful for answering them. You can ask for a copy of what a message of yours contained, or for it to be deleted, through the contact page, and it is done."
+      "id": "processors",
+      "title": "Processors",
+      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings). No other party receives it."
+    },
+    {
+      "id": "retention",
+      "title": "Retention",
+      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it. When that period ends, the data is deleted."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Privacy Policy",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Survive a Psycho Roblox Codes"
-    }
+    "dateModified": "2026-12-21"
   }
 }

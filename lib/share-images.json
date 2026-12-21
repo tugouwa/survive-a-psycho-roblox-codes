@@ -1,1 +1,8 @@
-{}
+{
+  "/images/site-atmosphere.png": {
+    "src": "/images/derived/share/site-atmosphere.0eea62ff.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "0eea62ff258ef03baa0e244966c4990a048d154403646fcb8ce485a14b1b79b4"
+  }
+}
