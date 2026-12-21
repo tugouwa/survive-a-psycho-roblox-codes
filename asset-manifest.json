@@ -1,0 +1,18 @@
+{
+  "available": [
+    "/images/site-atmosphere.png",
+    "/images/vision-manifest.json",
+    "/images/entities/spins4delay.svg",
+    "/images/entities/emotes4delay.svg",
+    "/images/entities/skins4delay.svg",
+    "/images/entities/wheel4delay.svg",
+    "/images/entities/mb4delay.svg",
+    "/images/entities/spins4you.svg",
+    "/images/entities/emotes4you.svg",
+    "/images/entities/skins4you.svg",
+    "/images/entities/wheel4you.svg",
+    "/images/entities/prepare4update.svg",
+    "/images/entities/thanks4playing.svg"
+  ],
+  "missing": []
+}

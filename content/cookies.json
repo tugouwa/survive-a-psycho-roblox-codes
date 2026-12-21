@@ -1,0 +1,65 @@
+{
+  "title": "Cookie Policy — Survive a Psycho Roblox Codes",
+  "description": "How Survive a Psycho Roblox Codes uses cookies and local storage, what we never track, and how to control both in your browser.",
+  "h1": "Cookie Policy",
+  "heroText": "Survive a Psycho Roblox Codes is an independent reference site run by its owner. We list the working and expired Roblox codes for the survival horror experience Survive a Psycho and stamp every list with a last checked date. This page explains what the site stores on your device, which is very little, and how to clear it.",
+  "ctas": [
+    {
+      "label": "Back to the codes list",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-store",
+      "title": "What this site stores",
+      "body": "The site runs no advertising trackers and no cross-site analytics. When you open the codes list, the page itself is served as static files, so there is no server session and nothing is written about your visit.",
+      "items": [
+        {
+          "title": "Essential cookies only",
+          "body": "The site sets no cookies of its own. If a cookie ever becomes necessary for a feature to work, this page will name it and say what it does before it is set."
+        },
+        {
+          "title": "Browser local storage",
+          "body": "Small notes may be saved in your browser's local storage, such as which code you last redeemed or copied, so the list can mark it. This never leaves your device and is cleared when you clear site data."
+        }
+      ]
+    },
+    {
+      "id": "third-parties",
+      "title": "Third parties",
+      "body": "Pages on this site link out to Roblox and to community sources such as the game's official Discord and its patch notes. Following those links takes you to other sites with their own policies, which this page does not cover. The site embeds no third-party scripts that follow you between sites."
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Controlling cookies and site data",
+      "body": "Every major browser lets you clear cookies and site data per site, usually under privacy or site settings. Clearing data for this site removes any local storage notes and nothing else: the codes list, the last checked stamp and the redeem steps all come back exactly as they were on your next visit.",
+      "steps": [
+        {
+          "title": "Open your browser's site settings",
+          "body": "Look for privacy, site data, or storage in your browser's settings menu."
+        },
+        {
+          "title": "Find this site and clear its data",
+          "body": "Search for the site's address in the list of sites storing data, then clear cookies and storage for it."
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions about this policy",
+      "body": "If something on the site stores data you did not expect, or you want a record of exactly what a page keeps, write through the form on the contact page and include the page address and the browser you use. The site is run by one owner, and every message is read by that owner."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy — Survive a Psycho Roblox Codes",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Survive a Psycho Roblox Codes"
+    },
+    "url": "https://site.example/cookies/"
+  }
+}

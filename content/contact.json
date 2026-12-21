@@ -1,0 +1,48 @@
+{
+  "title": "Contact",
+  "description": "Report an expired or broken Survive a Psycho code, send a correction or a new-code tip, or make a privacy request. What to include and when to expect a reply.",
+  "h1": "Contact",
+  "heroText": "This site is run independently by its owner. Write through the form on this page — it reaches the owner directly.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these three. Pick the one that fits and include what it asks for, so your message can be acted on.",
+      "items": [
+        {
+          "title": "A broken code",
+          "body": "Say which code failed, what the table marked it as, and what the game told you. That is enough to recheck it the same day."
+        },
+        {
+          "title": "A correction or a new-code tip",
+          "body": "Say what is wrong or where you saw the new code — a Discord message, the game's group, a video — so it can be verified before it goes on the table."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Say what you want done and any detail that identifies your message on this site. The site keeps no accounts, so most requests are simple."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What this site cannot help with",
+      "body": "The site publishes a codes table and nothing else. It cannot recover a Roblox account, reverse a ban, refund a purchase, or speak for the game's developers — those go through official Roblox support."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Survive a Psycho Roblox Codes"
+    }
+  }
+}

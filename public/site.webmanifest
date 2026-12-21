@@ -1,0 +1,16 @@
+{
+  "name": "Survive a Psycho Roblox Codes",
+  "short_name": "Survive a Psycho Roblox ",
+  "description": "The unofficial Survive a Psycho code list: every code with its working status and last-checked date. Copy a working code in one tap and redeem free in-game rewards.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#1c1118",
+  "theme_color": "#1c1118",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

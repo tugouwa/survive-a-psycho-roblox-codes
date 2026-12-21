@@ -1,0 +1,34 @@
+{
+  "title": "Privacy Policy",
+  "description": "What this site collects, what it never collects, where the work runs, and how to reach the owner about your data.",
+  "h1": "Privacy Policy",
+  "heroText": "This page explains what data this site handles and what it deliberately does not.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data-we-handle",
+      "title": "What the site handles",
+      "body": "You need no account and hand over no personal data to use the codes table. Messages you send through the contact form are kept only so they can be answered, and each carries whatever you chose to include.",
+      "items": [
+        {
+          "title": "What is never collected",
+          "body": "The site runs no advertising or tracking cookies, no sign-in, and no payment. The codes table does its work in your browser; nothing about your game account passes through this site, and none of its data is shared or sold."
+        }
+      ]
+    },
+    {
+      "id": "retention-rights",
+      "title": "Retention and your rights",
+      "body": "Contact-form messages are kept only as long as they are useful for answering them. You can ask for a copy of what a message of yours contained, or for it to be deleted, through the contact page, and it is done."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Survive a Psycho Roblox Codes"
+    }
+  }
+}
