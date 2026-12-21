@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-21T22:09:05.753Z",
+  "assets": {
+    "/images/site-atmosphere.png": {
+      "path": "/images/site-atmosphere.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#b6a69c",
+        "#b1bbc2",
+        "#241b16",
+        "#b7bab5",
+        "#b5b5ac"
+      ],
+      "contentDescription": "A young girl in a pale green shirt leans over a dark table arranging dotted game tiles, with a tablet in a pink rugged case propped up nearby.",
+      "subjectTags": [
+        "child",
+        "learning",
+        "tablet",
+        "game tiles",
+        "table",
+        "education"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "atmospheric-background",
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-21T22:09:05.753Z",
+      "sourceEtag": "9e2e97f99d83c04ea2873d0ec2228bf1"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-21T22:09:05.753Z"
+  }
+}
