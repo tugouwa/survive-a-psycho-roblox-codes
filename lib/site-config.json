@@ -211,6 +211,17 @@
       "copyContractRef": "copy:c35922227e0100b0e923e9ddeeada903d6336eadef1cb1b16eec64acae5fd0e0",
       "verdict": "not_applicable",
       "lastModified": "2026-12-22"
+    },
+    {
+      "path": "/roblox-codes/survive-the-killer/",
+      "contentKey": "roblox-codes-survive-the-killer",
+      "role": "guide",
+      "title": "Survive the Killer Codes — Working List and Redeem Steps",
+      "description": "Working Survive the Killer Roblox codes with a source and a last-checked date, expired codes listed separately, and the exact redeem steps. Non-official reference page.",
+      "index": true,
+      "navLabel": "Survive the Killer codes",
+      "lastModified": "2026-12-22",
+      "canonical": "/roblox-codes/survive-the-killer/"
     }
   ],
   "nav": [
@@ -230,6 +241,10 @@
         {
           "label": "Update Log",
           "href": "/survive-a-psycho-updates/"
+        },
+        {
+          "label": "Survive the Killer codes",
+          "href": "/roblox-codes/survive-the-killer/"
         }
       ]
     }
@@ -983,6 +998,10 @@
         {
           "label": "Update Log",
           "href": "/survive-a-psycho-updates/"
+        },
+        {
+          "label": "Survive the Killer codes",
+          "href": "/roblox-codes/survive-the-killer/"
         }
       ]
     },

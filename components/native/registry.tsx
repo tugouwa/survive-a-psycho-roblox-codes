@@ -10,6 +10,7 @@ import { CookiesPage } from "./LegalPage";
 import { PrivacyPage } from "./LegalPage";
 import CodesHubPage from "./CodesHubPage";
 import UpdatesLogPage from "./UpdatesLogPage";
+import SurviveTheKillerCodesPage from "./SurviveTheKillerCodesPage";
 import { TermsPage } from "./LegalPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
@@ -28,6 +29,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies/": CookiesPage,
   "/privacy/": PrivacyPage,
   "/roblox-codes/": CodesHubPage,
+  "/roblox-codes/survive-the-killer/": SurviveTheKillerCodesPage,
   "/survive-a-psycho-updates/": UpdatesLogPage,
   "/terms/": TermsPage,
 };
