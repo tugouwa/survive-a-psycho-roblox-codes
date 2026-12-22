@@ -53,6 +53,12 @@ function shortId(prefix) {
   return prefix + crypto.randomUUID().replace(/-/g, "").slice(0, 10);
 }
 
+/** Contact-row id in the owner inbox shape: "msg_" + 16 lowercase hex. */
+function contactId() {
+  const bytes = crypto.getRandomValues(new Uint8Array(8));
+  return "msg_" + [...bytes].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
 function signInReady(env) {
   return Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET);
 }
@@ -79,14 +85,28 @@ async function contact(request, env) {
   try {
     const ipHash = (await sha256Hex((request.headers.get("CF-Connecting-IP") || "0.0.0.0") + "|sap-codes")).slice(0, 16);
     const recent = await env.DB
-      .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ? AND created_at > ?")
+      .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_rate WHERE ip_hash = ? AND created_at > ?")
       .bind(ipHash, Date.now() - 3600_000)
       .first();
     if ((recent?.n ?? 0) >= CONTACT_LIMIT_PER_HOUR) return json({ error: "rate_limited" }, 429);
-    const id = shortId("cm_");
+    // Owner inbox shape: the owner's Studio inbox reads this table and only
+    // understands rows of (id "msg_"+16hex, path, payload JSON with name,
+    // email and message, ISO created_at) — a row in another shape never
+    // reaches the inbox, so the messages table keeps exactly this shape and
+    // the rate limit counts in its own shipsite_contact_rate table.
+    let path = "";
+    try { path = new URL(request.headers.get("Referer") || "").pathname.slice(0, 200); } catch {}
+    if (!path || !path.startsWith("/")) {
+      path = typeof body?.path === "string" && body.path.startsWith("/") ? body.path.slice(0, 200) : "/contact/";
+    }
+    const id = contactId();
     await env.DB
-      .prepare("INSERT INTO shipsite_contact_messages (id, kind, name, email, message, ip_hash, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)")
-      .bind(id, kind, name || null, email || null, message, ipHash, Date.now())
+      .prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)")
+      .bind(id, path, JSON.stringify({ name, email, message, kind }), new Date().toISOString())
+      .run();
+    await env.DB
+      .prepare("INSERT INTO shipsite_contact_rate (ip_hash, created_at) VALUES (?, ?)")
+      .bind(ipHash, Date.now())
       .run();
     return json({ ok: true, id });
   } catch (error) {

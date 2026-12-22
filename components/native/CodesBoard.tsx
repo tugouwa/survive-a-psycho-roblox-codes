@@ -138,22 +138,25 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
           />
         </div>
       </div>
-      <div className="tabs" role="group" aria-label={t.filterLabel}>
-        {(["all", "working", "expired"] as const).map((s) => (
-          <button
-            key={s}
-            type="button"
-            className="tab"
-            data-s={s}
-            data-on={tab === s ? "1" : "0"}
-            aria-pressed={tab === s}
-            onClick={() => setTab(s)}
-          >
-            {s === "all" ? t.tabAll : s === "working" ? t.tabWorking : t.tabExpired}
-            <span className="n">{counts[s]}</span>
-          </button>
-        ))}
-      </div>
+      <details className="ss-more">
+        <summary>{t.moreOptions}</summary>
+        <div className="tabs" role="group" aria-label={t.filterLabel}>
+          {(["all", "working", "expired"] as const).map((s) => (
+            <button
+              key={s}
+              type="button"
+              className="tab"
+              data-s={s}
+              data-on={tab === s ? "1" : "0"}
+              aria-pressed={tab === s}
+              onClick={() => setTab(s)}
+            >
+              {s === "all" ? t.tabAll : s === "working" ? t.tabWorking : t.tabExpired}
+              <span className="n">{counts[s]}</span>
+            </button>
+          ))}
+        </div>
+      </details>
       <table className="ss-table" data-tool-output="codes">
         <caption>{caption}</caption>
         <thead>

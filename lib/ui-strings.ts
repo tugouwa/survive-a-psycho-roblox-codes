@@ -16,6 +16,7 @@ const en = {
   colReward: "Reward",
   colStatus: "Status",
   filterLabel: "Show codes",
+  moreOptions: "More options",
   boardLabel: "Survive a Psycho codes board",
   homeH1: "Survive a Psycho Codes",
   tabAll: "All",
