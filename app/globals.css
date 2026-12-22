@@ -272,8 +272,17 @@ select {
   padding-inline-end: 38px;
 }
 textarea {
-  min-block-size: 8.5rem;
+  min-block-size: 10.5rem;
   resize: vertical;
+}
+/* The closing actions are one group: below the kit's tablet width, where the
+   pair wraps, each fills the line it sits on, so the group reads one width. */
+@media (max-width: 47.99rem) {
+  .ss-closing-action > .ss-primary,
+  .ss-closing-action > .ss-secondary {
+    flex: 1 1 auto;
+    min-inline-size: 0;
+  }
 }
 .form-status {
   margin: 4px 0 0;
