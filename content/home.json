@@ -91,6 +91,108 @@
           "body": "In-game boosts, currency and cosmetic freebies. The exact reward for each code is listed beside it in the working table."
         }
       ]
+    },
+    {
+      "id": "disagreements",
+      "title": "Codes other sites disagree about",
+      "body": "The big codes sites do not agree with each other. Try Hard Guides listed PREPARE4UPDATE and THANKS4PLAYING among its working codes on December 12, 2026, while Beebom's list, checked December 1, 2026, puts both in its expired list. A search for a \"survive a psycho code not working\" answer usually lands you in exactly this mess: the same code shown as active on one site and dead on another, with no check dates or sources to settle it. We do not pick a side we cannot verify — the verdicts below name who said what and when.",
+      "items": [
+        {
+          "title": "Why lists drift apart",
+          "body": "Codes expire quietly: a redemption cap fills or an event ends, and the game just starts rejecting the code. Sites that re-check on different days can each be right on the day they checked and out of date a week later."
+        },
+        {
+          "title": "What we do differently",
+          "body": "Every row on this page carries a check date, and where a code is disputed the table links to the sources that disagree. Nothing is marked working here unless the announcement behind it can be traced."
+        }
+      ]
+    },
+    {
+      "id": "spins4delay-verdicts",
+      "title": "SPINS4DELAY: who says working, who says expired",
+      "body": "The clearest example of the split. A search for \"spins4delay survive a psycho\" returns two opposite answers: Beebom lists SPINS4DELAY as a new working code worth 9 Spins, while Pro Game Guides files the same code on its inactive list. Our own check on December 22, 2026 found no announcement from the game's developers that SPINS4DELAY can be traced back to, so it stays off our working list above until one shows up.",
+      "table": {
+        "caption": "SPINS4DELAY — what each source says",
+        "columns": [
+          "Source",
+          "Verdict",
+          "Reward",
+          "Their date"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "[Beebom](https://beebom.com/survive-a-psycho-codes/)",
+              "Working (listed as NEW)",
+              "9 Spins",
+              "December 1, 2026"
+            ]
+          },
+          {
+            "cells": [
+              "[Pro Game Guides](https://progameguides.com/roblox/survive-a-psycho-codes/)",
+              "Expired — on its inactive codes list",
+              "9 Spins",
+              "December 20, 2026"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "confirmed",
+      "title": "What we could confirm (with dates)",
+      "body": "Per-code verification status, checked December 22, 2026. A code reaches working on this site only when its announcement can be traced and the weekly check passes it. Where the sources disagree and we cannot trace an announcement ourselves, the verdict is unconfirmed — with the date and the sources left beside it so you can judge.",
+      "table": {
+        "caption": "Disputed codes — verification status as of December 22, 2026",
+        "columns": [
+          "Code",
+          "What the sources say",
+          "Our verdict",
+          "Checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "SPINS4DELAY",
+              "[Beebom](https://beebom.com/survive-a-psycho-codes/): working (December 1, 2026). [Pro Game Guides](https://progameguides.com/roblox/survive-a-psycho-codes/): expired (December 20, 2026).",
+              "Unconfirmed — no announcement we can trace",
+              "2026-12-22"
+            ]
+          },
+          {
+            "cells": [
+              "PREPARE4UPDATE",
+              "[Try Hard Guides](https://tryhardguides.com/survive-a-psycho-codes/): working (December 12, 2026). [Beebom](https://beebom.com/survive-a-psycho-codes/): expired (December 1, 2026).",
+              "Unconfirmed — sources disagree",
+              "2026-12-22"
+            ]
+          },
+          {
+            "cells": [
+              "THANKS4PLAYING",
+              "[Try Hard Guides](https://tryhardguides.com/survive-a-psycho-codes/): working (December 12, 2026). [Beebom](https://beebom.com/survive-a-psycho-codes/): expired (December 1, 2026).",
+              "Unconfirmed — sources disagree",
+              "2026-12-22"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-it-means",
+      "title": "What this means for you",
+      "body": "If you searched \"survive a psycho code not working\" after pasting one of the disputed codes, you did nothing wrong: SPINS4DELAY and the other disputed codes sit exactly on the line where the sites disagree, and the game's own cap decides when they die. Spend your attempts on codes whose check date you can see, and treat any list without dates as a rumour.",
+      "items": [
+        {
+          "title": "Redeem it once, exactly",
+          "body": "Codes are case sensitive and many can only be redeemed once per account. If the game rejects a disputed code, move on — retrying will not lift the cap."
+        },
+        {
+          "title": "Tell us when a code dies",
+          "body": "The contact page takes the code text and where you saw it announced. Reports are re-checked on the weekly pass, and a code that fails leaves the working list with its date stamped."
+        }
+      ]
     }
   ],
   "faq": [

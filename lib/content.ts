@@ -121,6 +121,10 @@ function destutterHeading(value: string): string {
       const phrase = words.slice(i, i + n).map((word) => word.toLowerCase()).join(" ");
       for (let j = i + n; j + n <= words.length; j += 1) {
         if (words.slice(j, j + n).map((word) => word.toLowerCase()).join(" ") === phrase) {
+          // A repeat the author set off with clause punctuation is deliberate
+          // parallel phrasing (the frozen "who says working, who says expired"),
+          // not a generated stutter: leave it. Real stutters repeat mid-clause.
+          if (/[,:;!?—]$/i.test(words[j - 1] ?? "")) continue;
           return [...words.slice(0, j), ...words.slice(j + n)].join(" ");
         }
       }

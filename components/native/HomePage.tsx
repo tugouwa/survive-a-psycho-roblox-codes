@@ -82,6 +82,12 @@ export default function HomePage({ route, content, config }: PageProps) {
   const t = uiStringsFor(config.language);
   const c = content as unknown as HomeContent;
   const tableSection = c.sections.find((s) => s.table);
+  // The plate stays with the last plain section that renders single (positional,
+  // never by section id) so appender sections cannot move or drop it.
+  const plainSections = c.sections.filter((s) => !s.table && !s.steps);
+  const plateId = [...plainSections]
+    .reverse()
+    .find((s) => (s.items?.length ?? 0) === 1)?.id;
   const rows: BoardRow[] = (tableSection?.table?.rows ?? []).map((r) => ({
     code: r.cells[0] ?? "",
     reward: r.cells[1] ?? "",
@@ -138,7 +144,57 @@ export default function HomePage({ route, content, config }: PageProps) {
           </div>
         </section>
 
-        {c.sections.map((section, idx) => {
+        {c.sections.map((section) => {
+          // Additional table sections render their own board inline; the hero
+          // board keeps reading the first table section (the working list).
+          if (section.table && section.id !== tableSection?.id) {
+            const tb = section.table;
+            return (
+              <section className="ss-section" key={section.id} id={section.id}>
+                <div className="ss-container">
+                  <div className="ss-head">
+                    <h2>{section.title}</h2>
+                  </div>
+                  {section.body ? (
+                    <div className="ss-flow">
+                      <p>{linkify(section.body)}</p>
+                    </div>
+                  ) : null}
+                  {itemsBlocks(section.items)}
+                  <div className="ss-scroll">
+                    <table className="ss-table">
+                      <caption>{tb.caption}</caption>
+                      <thead>
+                        <tr>
+                          {tb.columns.map((col) => (
+                            <th scope="col" key={col}>
+                              {col}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {tb.rows.map((row) => (
+                          <tr className="row" key={row.cells[0]}>
+                            {row.cells.map((cell, i) => (
+                              <td key={i} data-label={tb.columns[i] ?? ""}>
+                                {linkify(cell)}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  {tb.lastCheckedAt ? (
+                    <p className="ss-small ss-muted">
+                      {linkify(tb.lastCheckedAt)}
+                    </p>
+                  ) : null}
+                </div>
+              </section>
+            );
+          }
           if (section.table) {
             // The table itself is the board above; this section carries the
             // approved prose that explains the list, in the content's order.
@@ -194,15 +250,15 @@ export default function HomePage({ route, content, config }: PageProps) {
                       </div>
                       {section.body ? <p>{linkify(section.body)}</p> : null}
                     </div>
-                    {/* The last content section's aside carries the page's one
-                        drawn moment — the ritual stamp and fan plate — keyed
-                        by position, never by section id. */}
+                    {/* The last plain single-item section's aside carries the
+                        page's one drawn moment — the ritual stamp and fan
+                        plate (plateId above). */}
                     <aside className="ss-flow">
-                      {idx === c.sections.length - 1 ? (
+                      {section.id === plateId ? (
                         <p className="stamp">{t.asideStamp}</p>
                       ) : null}
                       {itemsBlocks(section.items)}
-                      {idx === c.sections.length - 1 ? (
+                      {section.id === plateId ? (
                         <figure className="plate-figure">
                           <StampPlate date={stampDate(table?.lastCheckedAt)} alt={t.plateAlt} />
                           <figcaption>{t.plateCaption}</figcaption>
