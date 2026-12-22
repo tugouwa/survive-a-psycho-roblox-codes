@@ -91,6 +91,9 @@ export default function HomePage({ route, content, config }: PageProps) {
     status: (r.status ?? String(r.cells[2] ?? "unconfirmed")).toLowerCase(),
   }));
 
+  // Visual anchor for the redeem section: the top working code, drawn in code.
+  const topReward = rows.find((r) => r.status === "working");
+
   const primary = c.ctas[0]
     ? { ...c.ctas[0], href: c.ctas[0].href === route.path ? "#codes" : c.ctas[0].href }
     : null;
@@ -136,6 +139,19 @@ export default function HomePage({ route, content, config }: PageProps) {
         <section className="ss-section" id="how-to-redeem">
           <h2>{how.title}</h2>
           <p className="ss-lede">{how.body}</p>
+          {/* The redeem strip is the eye's anchor in this stretch: the top
+              working code, shown as the game hands it out — the code box and
+              its stamped reward, drawn in code, no screenshot. */}
+          {topReward && (
+            <div className="redeem-demo" role="img" aria-label={`${topReward.code} redeemed in Survive a Psycho: ${topReward.reward}`}>
+              <span className="redeem-demo-game ui">Survive a Psycho</span>
+              <span className="redeem-demo-box">
+                <span className="redeem-demo-prompt">Enter code</span>
+                <code>{topReward.code}</code>
+              </span>
+              <span className="chip working">{topReward.reward}</span>
+            </div>
+          )}
           <div className="ss-cols">
             <ol className="steps">
               {(how.steps ?? []).map((step) => (

@@ -107,11 +107,19 @@ export default function ContactForm({ t }: { t: UiStrings }) {
             </p>
           )}
         </div>
-        <button type="submit" className="ss-primary" aria-busy={status === "sending"} disabled={status === "sending"}>
+        <button
+          type="submit"
+          className="ss-primary"
+          data-jtbd-action="contact-send"
+          aria-busy={status === "sending"}
+          disabled={status === "sending"}
+        >
           {status === "sending" ? t.sendingLabel : t.sendLabel}
         </button>
         <p
           className="form-status"
+          data-tool-output="contact"
+          data-state={state}
           data-shipsite-status
           role="status"
           aria-live="polite"
