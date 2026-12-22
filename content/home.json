@@ -91,21 +91,6 @@
           "body": "In-game boosts, currency and cosmetic freebies. The exact reward for each code is listed beside it in the working table."
         }
       ]
-    },
-    {
-      "id": "faq",
-      "title": "Checked weekly, updated on patch day",
-      "body": "When a new code passes its check, it goes straight into the working table above and the update log records what changed. If a code on the list stops working for you, report it and it is re-verified before the next scheduled pass.",
-      "items": [
-        {
-          "title": "Track what changed",
-          "body": "The [update log](/survive-a-psycho-updates/) lists every addition and expiration by date, so returning players can see what is new since their last visit."
-        },
-        {
-          "title": "Found a dead code?",
-          "body": "Send the code and the date you tried it through the [contact page](/contact/). Reports are checked before the next weekly pass."
-        }
-      ]
     }
   ],
   "faq": [

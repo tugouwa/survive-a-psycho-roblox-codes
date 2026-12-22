@@ -1,33 +1,25 @@
 {
-  "title": "Cookie Notice — Survive a Psycho Roblox Codes",
-  "description": "This site sets no tracking or advertising cookies. Any cookies present are the minimal technical kind needed to serve the pages and remember display choices.",
-  "h1": "Cookie Notice",
-  "heroText": "Short notice, because the answer is short: this site runs no advertising or tracking cookies.",
+  "title": "Cookie Policy — Survive a Psycho Roblox Codes",
+  "description": "Cookie Policy for Survive a Psycho Roblox Codes: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Survive a Psycho Roblox Codes. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies-used",
-      "title": "Cookies used",
-      "body": "Any cookie on this site is a minimal technical one: needed to serve the pages, or to remember a display choice you made, such as light or dark mode. No cookie follows you between sites or builds a profile."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "third-parties",
-      "title": "Third parties",
-      "body": "No advertising networks or tracking scripts are loaded. The contact form submits to this site's own backend, not to a third-party form service."
-    },
-    {
-      "id": "managing-cookies",
-      "title": "Controlling cookies",
-      "body": "Your browser's settings control or delete cookies site-wide; blocking them does not break anything on this site."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookie Notice",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Survive a Psycho Roblox Codes"
-    }
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-22"
   }
 }

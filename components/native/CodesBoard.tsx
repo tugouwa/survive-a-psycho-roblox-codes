@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { track } from "../../lib/shipsite-events";
 import { formatMessage, type UiStrings } from "../../lib/ui-strings";
 
-export type BoardRow = { code: string; reward: string; status: string };
+export type BoardRow = { code: string; reward: string; status: string; lastChecked?: string };
 
 const STATUS_KEY: Record<string, keyof UiStrings> = {
   working: "statusWorking",
@@ -16,8 +16,9 @@ const STATUS_KEY: Record<string, keyof UiStrings> = {
  * The codes board: the home page's tool (capability codes-lookup, operation
  * dataset-query). Ships with the whole table preloaded; the search and the
  * status tabs filter it on the device, and Copy puts a code on the clipboard.
- * Idle state is the Working tab with the working rows, per the capability's
- * own states contract; a filter with no matches is the error state.
+ * Idle state is the Working tab while working rows exist; with none yet (the
+ * honest early state) it opens on All so the dated unconfirmed notice row
+ * shows. A filter with no matches is the error state.
  */
 export default function CodesBoard({ rows, caption, stamp, note, t }: {
   rows: BoardRow[];
@@ -26,15 +27,11 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
   note: string;
   t: UiStrings;
 }) {
-  const [tab, setTab] = useState<"all" | "working" | "expired">("working");
+  const defaultTab = rows.some((r) => r.status === "working") ? "working" : "all";
+  const [tab, setTab] = useState<"all" | "working" | "expired">(defaultTab);
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState<string | null>(null);
   const [announce, setAnnounce] = useState("");
-  // The status filter is the one control that does not belong to the first
-  // screen's one main path: it stays behind the "More options" fold, and it
-  // enters the DOM only when the fold is first opened, so the unopened board
-  // asks for the search and the per-row Copy alone.
-  const [moreOpen, setMoreOpen] = useState(false);
   const timer = useRef<number | null>(null);
 
   useEffect(() => () => {
@@ -68,11 +65,11 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
     ? visible.filter((r) => (r.code + " " + r.reward).includes(query.trim())).length
     : visible.length;
   const showCaseNote = q !== "" && visible.length > 0 && strictVisible === 0;
-  const acted = q !== "" || tab !== "working";
+  const acted = q !== "" || tab !== defaultTab;
   const state = visible.length === 0 && acted ? "error" : acted ? "success" : "idle";
 
   function reset() {
-    setTab("working");
+    setTab(defaultTab);
     setQuery("");
   }
 
@@ -143,62 +140,65 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
           />
         </div>
       </div>
-      <details
-        className="ss-more"
-        onToggle={(e) => setMoreOpen(e.currentTarget.open)}
-      >
-        <summary>{t.moreOptions}</summary>
-        {moreOpen && (
-        <div className="tabs" role="group" aria-label={t.filterLabel}>
-          {(["all", "working", "expired"] as const).map((s) => (
-            <button
-              key={s}
-              type="button"
-              className="tab"
-              data-s={s}
-              data-on={tab === s ? "1" : "0"}
-              aria-pressed={tab === s}
-              onClick={() => setTab(s)}
-            >
-              {s === "all" ? t.tabAll : s === "working" ? t.tabWorking : t.tabExpired}
-              <span className="n">{counts[s]}</span>
-            </button>
-          ))}
-        </div>
-        )}
-      </details>
-      <table className="ss-table" data-tool-output="codes">
+      <div className="tabs" role="tablist" aria-label={t.filterLabel}>
+        {(["all", "working", "expired"] as const).map((s) => (
+          <button
+            key={s}
+            type="button"
+            className="tab"
+            data-s={s}
+            role="tab"
+            aria-selected={tab === s}
+            aria-controls="codes-table"
+            onClick={() => setTab(s)}
+          >
+            {s === "all" ? t.tabAll : s === "working" ? t.tabWorking : t.tabExpired}
+            <span className="num">{counts[s]}</span>
+          </button>
+        ))}
+      </div>
+      <table className="ss-table codes" id="codes-table" data-tool-output="codes">
         <caption>{caption}</caption>
         <thead>
           <tr>
             <th scope="col">{t.colCode}</th>
             <th scope="col">{t.colReward}</th>
             <th scope="col">{t.colStatus}</th>
-            <th scope="col">
-              <span className="sr-only">{t.copyLabel}</span>
-            </th>
+            <th scope="col">{t.colLastChecked}</th>
+            <th scope="col">{t.copyLabel}</th>
           </tr>
         </thead>
         <tbody>
           {visible.map((r) => (
             <tr key={r.code} className={"row" + (r.status === "expired" ? " expired" : "")} data-s={r.status}>
-              <td className="code">
-                <span className="code-txt">{r.code}</span>
+              <td className="code" data-label={t.colCode}>
+                {r.status === "unconfirmed" ? (
+                  <span className="notice-txt">{r.code}</span>
+                ) : (
+                  <span className="code-txt">{r.code}</span>
+                )}
               </td>
               <td data-label={t.colReward}>{r.reward}</td>
               <td data-label={t.colStatus}>
                 <span className={"chip " + r.status}>{statusLabel(r.status)}</span>
               </td>
+              <td className="when" data-label={t.colLastChecked}>
+                {r.lastChecked || "—"}
+              </td>
               <td className="act" data-label={t.copyLabel}>
-                <button
-                  type="button"
-                  className="copy-btn"
-                  data-code={r.code}
-                  data-copied={copied === r.code ? "1" : "0"}
-                  onClick={() => copy(r.code)}
-                >
-                  {copied === r.code ? t.copiedLabel : t.copyLabel}
-                </button>
+                {r.status === "working" ? (
+                  <button
+                    type="button"
+                    className="copy-btn"
+                    data-code={r.code}
+                    data-copied={copied === r.code ? "1" : "0"}
+                    onClick={() => copy(r.code)}
+                  >
+                    {copied === r.code ? t.copiedLabel : t.copyLabel}
+                  </button>
+                ) : (
+                  <span className="none" aria-hidden="true">—</span>
+                )}
               </td>
             </tr>
           ))}

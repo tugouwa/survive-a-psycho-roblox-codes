@@ -6,6 +6,8 @@
 const KINDS = ["broken_code", "correction", "new_code_tip", "privacy"];
 const CONTACT_LIMIT_PER_HOUR = 5;
 const SESSION_TTL_MS = 14 * 24 * 3600 * 1000;
+const OAUTH_STATE_TTL_MS = 600_000;
+const BROWSER_COOKIE = "sp_oauth_browser";
 
 function json(data, status = 200, extraHeaders = []) {
   const headers = new Headers({
@@ -150,7 +152,7 @@ async function authConfig(request, env) {
 }
 
 async function googleStart(request, env) {
-  if (!signInReady(env)) {
+  if (!signInReady(env) || !env.DB) {
     return wantsHtml(request)
       ? browserRedirect(request, "/?sign_in=google_auth_not_configured")
       : json({ error: "google_auth_not_configured" }, 409);
@@ -158,6 +160,25 @@ async function googleStart(request, env) {
   const url = new URL(request.url);
   const state = crypto.randomUUID().replace(/-/g, "");
   const returnTo = safeReturnTo(url.searchParams.get("returnTo"));
+  // Each start binds its own state row to the browser proof cookie, so a
+  // second start (a retry, another tab) never overwrites an earlier
+  // attempt's proof. States expire after 10 minutes.
+  const browser = readCookie(request, BROWSER_COOKIE) || crypto.randomUUID().replace(/-/g, "");
+  try {
+    await env.DB
+      .prepare("INSERT INTO shipsite_oauth_states (state, browser, return_to, created_at) VALUES (?, ?, ?, ?)")
+      .bind(state, browser, returnTo, Date.now())
+      .run();
+    await env.DB
+      .prepare("DELETE FROM shipsite_oauth_states WHERE created_at <= ?")
+      .bind(Date.now() - OAUTH_STATE_TTL_MS)
+      .run();
+  } catch (error) {
+    console.error("oauth_state_store_failed:", error?.message ?? error);
+    return wantsHtml(request)
+      ? browserRedirect(request, "/?sign_in=google_auth_failed")
+      : json({ error: "state_store_failed" }, 500);
+  }
   const params = new URLSearchParams({
     client_id: env.GOOGLE_CLIENT_ID,
     redirect_uri: new URL("/api/auth/google/callback", url).toString(),
@@ -165,11 +186,11 @@ async function googleStart(request, env) {
     scope: "openid email profile",
     state,
   });
-  return browserRedirect(request, `https://accounts.google.com/o/oauth2/v2/auth?${params}`, `sp_oauth_state=${state}|${encodeURIComponent(returnTo)}; Path=/; Max-Age=600; HttpOnly; Secure; SameSite=Lax`);
+  return browserRedirect(request, `https://accounts.google.com/o/oauth2/v2/auth?${params}`, `${BROWSER_COOKIE}=${browser}; Path=/; Max-Age=600; HttpOnly; Secure; SameSite=Lax`);
 }
 
 async function googleCallback(request, env) {
-  if (!signInReady(env)) {
+  if (!signInReady(env) || !env.DB) {
     return wantsHtml(request)
       ? browserRedirect(request, "/?sign_in=google_auth_not_configured")
       : json({ error: "google_auth_not_configured" }, 409);
@@ -177,9 +198,27 @@ async function googleCallback(request, env) {
   const url = new URL(request.url);
   const code = url.searchParams.get("code") || "";
   const state = url.searchParams.get("state") || "";
-  const [expected, returnToRaw] = (readCookie(request, "sp_oauth_state") || "|").split("|");
-  if (!code || !state || state !== expected) {
-    return browserRedirect(request, "/?sign_in=google_auth_failed", clearedCookie("sp_oauth_state"));
+  const browser = readCookie(request, BROWSER_COOKIE);
+  // Both callback orders land here — the success order (code + state) and
+  // Google's error order (?error=…&state=…) — and either way the presented
+  // state is spent once: the first callback that names a live, unexpired
+  // state bound to this browser proof consumes it atomically (DELETE
+  // … RETURNING in one statement); a replay or a mismatched browser
+  // consumes nothing.
+  let returnTo = "";
+  let consumed = false;
+  try {
+    const row = await env.DB
+      .prepare("DELETE FROM shipsite_oauth_states WHERE state = ? AND browser = ? AND created_at > ? RETURNING return_to")
+      .bind(state, browser, Date.now() - OAUTH_STATE_TTL_MS)
+      .first();
+    consumed = Boolean(row);
+    returnTo = safeReturnTo(decodeURIComponent(String(row?.return_to ?? "")));
+  } catch (error) {
+    console.error("oauth_state_consume_failed:", error?.message ?? error);
+  }
+  if (!consumed || !code || !state) {
+    return browserRedirect(request, "/?sign_in=google_auth_failed", clearedCookie(BROWSER_COOKIE));
   }
   let email = null;
   let sub = null;
@@ -220,7 +259,7 @@ async function googleCallback(request, env) {
     console.error("session_store_failed:", error?.message ?? error);
     return browserRedirect(request, "/?sign_in=google_auth_failed", clearedCookie("sp_oauth_state"));
   }
-  return browserRedirect(request, safeReturnTo(decodeURIComponent(returnToRaw || "/")), `${sessionCookie(id)}; ${clearedCookie("sp_oauth_state")}`);
+  return browserRedirect(request, returnTo, `${sessionCookie(id)}; ${clearedCookie(BROWSER_COOKIE)}`);
 }
 
 async function authMe(request, env) {

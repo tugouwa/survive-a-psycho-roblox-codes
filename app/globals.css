@@ -8,8 +8,7 @@
    page's lines, the spacing and type scale and the control sizes, and the
    line above adds its names beside Tailwind's own (p-group, gap-related,
    text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
-   radius utilities after the site's CSS variables (bg-accent → var(--accent),
-   rounded-control → var(--radius-control), …); a variable the site does not
+   radius utilities after the site's CSS variables (bg-accent → var(--accent), rounded-control → var(--radius-control), …); a variable the site does not
    define paints nothing. Rename, extend or delete it as the design needs. */
 @theme inline {
   --color-background: var(--background);
@@ -43,3 +42,344 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+
+/* ── The site's look: chrome, steps, forms and the table bits the kit leaves
+   to the site. The palette, fonts, radius and control states come from the
+   recipe (components/native/recipe-styles.ts). Flat fills, no shadows, no
+   hairlines: sections and FAQ entries sit apart by space and tone steps. ── */
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  inset-block-start: var(--space-2xs);
+  inset-inline-start: -100vw;
+  z-index: 60;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: var(--radius-ctl);
+  text-decoration: none;
+}
+.skip-link:focus-visible {
+  inset-inline-start: var(--space-2xs);
+}
+
+/* Chrome */
+.ss-header {
+  background: var(--surface);
+  border-block-end: 2px solid var(--surface-alt);
+}
+.ss-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-block-size: 44px;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+.ss-brand-mark {
+  border-radius: 8px;
+}
+.ss-brand-name {
+  font-family: var(--heading);
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+}
+.ss-header-nav {
+  gap: 4px;
+}
+.ss-header-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding: 8px 12px;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: var(--radius-ctl);
+}
+.ss-header-nav a:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.ss-header-nav a:active {
+  background: var(--accent-active);
+  color: var(--on-accent);
+}
+.ss-header-nav a[aria-current="page"] {
+  color: var(--accent);
+}
+.ss-header-nav a[aria-current="page"]:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.ss-header-menu > summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding: 8px 14px;
+  color: inherit;
+  font-weight: 700;
+  border-radius: var(--radius-ctl);
+}
+.ss-header-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.ss-header-menu > summary:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.ss-header-drawer a {
+  padding: 10px 4px;
+  color: var(--accent);
+  font-weight: 700;
+}
+.ss-footer h3 {
+  font-size: var(--step-0);
+}
+.ss-footer a:hover {
+  color: var(--accent);
+}
+.ss-footer-small {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Actions */
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ss-related);
+}
+.ss-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: none;
+  border-radius: var(--radius-ctl);
+  font: inherit;
+  font-weight: 700;
+  padding: 12px 22px;
+  min-block-size: 48px;
+  cursor: pointer;
+}
+.ss-primary:hover {
+  background: var(--accent-hover);
+}
+.ss-primary:active {
+  background: var(--accent-active);
+}
+.ss-primary:focus-visible,
+.ss-secondary:focus-visible,
+.link-btn:focus-visible {
+  outline: 2px solid var(--unconfirmed);
+  outline-offset: 2px;
+}
+.ss-secondary {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 12px 6px;
+  min-block-size: 44px;
+}
+.ss-secondary:hover {
+  color: var(--accent);
+}
+.ss-muted {
+  color: var(--muted);
+}
+
+/* Redeem steps: a real sequence numbered plainly, one stamped badge per step */
+.steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--ss-related);
+}
+.step-card {
+  counter-increment: step;
+  position: relative;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: var(--space-s);
+  padding-inline-start: calc(var(--space-s) + 2.6rem);
+}
+.step-card::before {
+  content: counter(step);
+  position: absolute;
+  inset-block-start: var(--space-s);
+  inset-inline-start: var(--space-s);
+  inline-size: 1.9rem;
+  block-size: 1.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--accent);
+  border-radius: 50%;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: var(--step--1);
+}
+.step-card h3 {
+  font-size: var(--step-0);
+}
+.step-card p {
+  margin: 0;
+  color: var(--muted);
+  max-inline-size: 46ch;
+}
+@media (min-width: 56rem) {
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Contact form card */
+.ss-form-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: var(--space-m-l);
+}
+.field {
+  display: grid;
+  gap: 6px;
+}
+.field label {
+  font-weight: 700;
+}
+.field-error {
+  margin: 2px 0 0;
+  color: var(--unconfirmed);
+  font-size: var(--step--1);
+}
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23f6eef1' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-inline-end: 38px;
+}
+textarea {
+  min-block-size: 8.5rem;
+  resize: vertical;
+}
+.form-status {
+  margin: 4px 0 0;
+  min-block-size: 1.4em;
+  font-size: var(--step--1);
+}
+.form-status[data-ok="1"] {
+  color: var(--working);
+}
+.form-status[data-ok="0"] {
+  color: var(--unconfirmed);
+}
+
+/* FAQ: one quiet stack, separated by space, no divider lines */
+.faq {
+  display: grid;
+  gap: var(--space-2xs);
+}
+.faq details {
+  border: none;
+  padding: var(--space-2xs) 0;
+}
+.faq summary {
+  min-block-size: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.faq details[open] summary {
+  margin-block-end: var(--space-2xs);
+}
+.faq details > p {
+  margin: 0;
+  color: var(--muted);
+  max-inline-size: var(--ss-measure);
+}
+
+/* Legal document: a centred reading column (nothing sits beside it) */
+.ss-doc {
+  max-inline-size: var(--ss-measure);
+}
+.doc-meta {
+  margin: 0 0 var(--ss-related);
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+/* Tables the site owns */
+.ss-table .when {
+  white-space: nowrap;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.ss-table .none {
+  color: var(--muted);
+}
+.ss-table tr[data-s="expired"] .code-txt {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+.notice-txt {
+  color: var(--muted);
+}
+/* Literal code strings and in-game UI labels are the only monospace on the
+   site (stamps and table headers stay in the body face). */
+.code-txt {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.95em;
+}
+.ui {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.9em;
+}
+
+/* Figure */
+.figure {
+  margin: 0;
+}
+.figure img {
+  display: block;
+  inline-size: 100%;
+  border-radius: var(--radius);
+}
+.figure figcaption {
+  margin-block-start: var(--space-2xs);
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Codes board tabs — always visible on the first screen per the comp */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 2px;}
+.tab .num{font-variant-numeric:tabular-nums;font-size:.9rem;color:var(--muted);}
+.tab[aria-selected="true"] .num{color:var(--on-accent);opacity:.85;}
+/* The check-ritual plate figure in the overview aside */
+.plate-figure{margin:14px 0 0;}
+.plate-figure figcaption{color:var(--muted);font-size:.85rem;line-height:1.5;margin-top:8px;}
+.plate-svg{display:block;width:100%;height:auto;}
+
+/* Legal documents: the reading column sits centred (nothing beside it) and
+   each section heading gets room above, clear of the previous section's text */
+.ss-doc{margin-inline:auto;}
+.ss-doc section h2{margin-top:2.4em;}
