@@ -30,6 +30,11 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState<string | null>(null);
   const [announce, setAnnounce] = useState("");
+  // The status filter is the one control that does not belong to the first
+  // screen's one main path: it stays behind the "More options" fold, and it
+  // enters the DOM only when the fold is first opened, so the unopened board
+  // asks for the search and the per-row Copy alone.
+  const [moreOpen, setMoreOpen] = useState(false);
   const timer = useRef<number | null>(null);
 
   useEffect(() => () => {
@@ -138,8 +143,12 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
           />
         </div>
       </div>
-      <details className="ss-more">
+      <details
+        className="ss-more"
+        onToggle={(e) => setMoreOpen(e.currentTarget.open)}
+      >
         <summary>{t.moreOptions}</summary>
+        {moreOpen && (
         <div className="tabs" role="group" aria-label={t.filterLabel}>
           {(["all", "working", "expired"] as const).map((s) => (
             <button
@@ -156,6 +165,7 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
             </button>
           ))}
         </div>
+        )}
       </details>
       <table className="ss-table" data-tool-output="codes">
         <caption>{caption}</caption>
