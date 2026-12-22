@@ -183,10 +183,10 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
                 <span className={"chip " + r.status}>{statusLabel(r.status)}</span>
               </td>
               <td className="when" data-label={t.colLastChecked}>
-                {r.lastChecked || "—"}
+                {r.lastChecked}
               </td>
               <td className="act" data-label={t.copyLabel}>
-                {r.status === "working" ? (
+                {r.status === "working" && (
                   <button
                     type="button"
                     className="copy-btn"
@@ -196,8 +196,6 @@ export default function CodesBoard({ rows, caption, stamp, note, t }: {
                   >
                     {copied === r.code ? t.copiedLabel : t.copyLabel}
                   </button>
-                ) : (
-                  <span className="none" aria-hidden="true">—</span>
                 )}
               </td>
             </tr>

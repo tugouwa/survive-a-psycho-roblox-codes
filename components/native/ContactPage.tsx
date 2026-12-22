@@ -34,43 +34,35 @@ export default function ContactPage({ route, content, config }: PageProps) {
           <div className="ss-hero-head">
             <h1>{c.h1 ?? ""}</h1>
           </div>
-          {c.heroText ? (
-            <div className="ss-hero-intro">
-              <p className="ss-lead">{c.heroText}</p>
-            </div>
-          ) : null}
         </section>
         <section className="ss-section" id="contact-form">
           <div className="ss-container">
-            <div className="ss-body" data-aside>
-              <div className="ss-flow">
-                {guide ? (
-                  <>
-                    <div className="ss-head">
-                      <h2>{guide.title}</h2>
-                    </div>
-                    {guide.body ? <p>{linkify(guide.body)}</p> : null}
-                    {(guide.items ?? []).map((item) => (
-                      <div className="ss-flow" key={item.title}>
-                        <h3>{item.title}</h3>
-                        <p>{linkify(item.body)}</p>
-                      </div>
-                    ))}
-                  </>
-                ) : null}
-                <div className="ss-form-card">
-                  <ContactForm t={t} />
-                </div>
-              </div>
-              {cannot ? (
-                <aside className="ss-flow">
-                  <div className="ss-head">
-                    <h2>{cannot.title}</h2>
-                  </div>
-                  {cannot.body ? <p>{linkify(cannot.body)}</p> : null}
-                </aside>
-              ) : null}
+            <div className="ss-flow">
+              <ContactForm t={t} />
+              {c.heroText ? <p className="ss-lead">{c.heroText}</p> : null}
             </div>
+            {guide ? (
+              <div className="ss-flow">
+                <div className="ss-head">
+                  <h2>{guide.title}</h2>
+                </div>
+                {guide.body ? <p>{linkify(guide.body)}</p> : null}
+                {(guide.items ?? []).map((item) => (
+                  <div className="ss-flow" key={item.title}>
+                    <h3>{item.title}</h3>
+                    <p>{linkify(item.body)}</p>
+                  </div>
+                ))}
+              </div>
+            ) : null}
+            {cannot ? (
+              <div className="ss-flow">
+                <div className="ss-head">
+                  <h2>{cannot.title}</h2>
+                </div>
+                {cannot.body ? <p>{linkify(cannot.body)}</p> : null}
+              </div>
+            ) : null}
             {expect ? (
               <div className="ss-flow" id={expect.id}>
                 <div className="ss-head">
