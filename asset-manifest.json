@@ -2,17 +2,13 @@
   "available": [
     "/images/site-atmosphere.png",
     "/images/vision-manifest.json",
-    "/images/entities/spins4delay.svg",
-    "/images/entities/emotes4delay.svg",
-    "/images/entities/skins4delay.svg",
-    "/images/entities/wheel4delay.svg",
-    "/images/entities/mb4delay.svg",
-    "/images/entities/spins4you.svg",
-    "/images/entities/emotes4you.svg",
-    "/images/entities/skins4you.svg",
-    "/images/entities/wheel4you.svg",
-    "/images/entities/prepare4update.svg",
-    "/images/entities/thanks4playing.svg"
+    "/images/entities/no-confirmed-code-at-the-last-check.svg",
+    "/images/entities/survive-a-psycho.svg",
+    "/images/entities/survive-the-killer.svg",
+    "/images/entities/psycho-infinity.svg",
+    "/images/entities/shattered-psycho-online.svg",
+    "/images/entities/survive-zombie-arena.svg",
+    "/images/entities/2026-12-22.svg"
   ],
   "missing": []
 }

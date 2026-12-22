@@ -1,12 +1,12 @@
 {
-  "title": "Contact",
-  "description": "Report an expired or broken Survive a Psycho code, send a correction or a new-code tip, or make a privacy request. What to include and when to expect a reply.",
-  "h1": "Contact",
-  "heroText": "This site is run independently by its owner. Write through the form on this page — it reaches the owner directly.",
+  "title": "Contact — Report a Dead Survive a Psycho Code",
+  "description": "Found a code on our Survive a Psycho list that no longer works, or spotted a new one? Send it through the form. What to include, and what this site cannot help with.",
+  "h1": "Contact — Report a Dead Code",
+  "heroText": "The fastest way to reach this site is the message form below. It goes straight to the site's owner, and every report of a dead or missing Roblox code is checked against the live game before the list changes.",
   "ctas": [
     {
-      "label": "Send a message",
-      "href": "/contact/",
+      "label": "Back to the working codes list",
+      "href": "/",
       "primary": true
     }
   ],
@@ -14,32 +14,41 @@
     {
       "id": "what-to-write",
       "title": "What to write about",
-      "body": "Most messages fall into one of these three. Pick the one that fits and include what it asks for, so your message can be acted on.",
+      "body": "One subject per message keeps the reply fast. Pick the kind that fits yours:",
       "items": [
         {
-          "title": "A broken code",
-          "body": "Say which code failed, what the table marked it as, and what the game told you. That is enough to recheck it the same day."
+          "title": "A dead code",
+          "body": "Tell us the code text exactly as shown and the date you tried it. We re-test it in-game, then move it to the expired list with a dated entry in the update log."
         },
         {
-          "title": "A correction or a new-code tip",
-          "body": "Say what is wrong or where you saw the new code — a Discord message, the game's group, a video — so it can be verified before it goes on the table."
+          "title": "A new code we are missing",
+          "body": "Send the code and where you saw it announced. We redeem it ourselves before adding it, so a code that only works for one account never reaches the list."
         },
         {
-          "title": "A privacy request",
-          "body": "Say what you want done and any detail that identifies your message on this site. The site keeps no accounts, so most requests are simple."
+          "title": "A correction",
+          "body": "If a detail on the site is wrong — a reward description, a redeem step — say what you read and what you expected instead."
+        },
+        {
+          "title": "Privacy or removal request",
+          "body": "Ask through the same form; the privacy policy explains what the site stores, which is very little."
         }
       ]
     },
     {
       "id": "what-we-cannot-help",
       "title": "What this site cannot help with",
-      "body": "The site publishes a codes table and nothing else. It cannot recover a Roblox account, reverse a ban, refund a purchase, or speak for the game's developers — those go through official Roblox support."
+      "body": "This is an unofficial fan reference with no access to Roblox or the game developer's systems. The site cannot recover a banned or lost Roblox account, refund a purchase, fix a game bug, or remove a ban. Those go to Roblox support or the developer's own channels, such as the game's official Discord."
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "Reports are read and acted on when the list is next checked. There is no reply-to-address system on this site: if your report changes the list, the change itself is the answer, dated in the update log."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Contact",
+    "@type": "Article",
+    "headline": "Contact — Report a Dead Code",
     "publisher": {
       "@type": "Organization",
       "name": "Survive a Psycho Roblox Codes"

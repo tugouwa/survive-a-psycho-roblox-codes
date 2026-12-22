@@ -1,0 +1,164 @@
+{
+  "title": "Survive A Psycho Roblox Codes — More Roblox Horror Game Codes",
+  "description": "Roblox horror game codes in one place: which games this site covers, how codes work, and when they expire. Survive a Psycho and the sibling horror games around it.",
+  "h1": "Roblox Horror Game Codes",
+  "heroText": "Every game on this list is a Roblox horror or survival game that gives out free rewards through codes. This directory shows which ones Survive a Psycho Roblox Codes covers and links you straight to the working list for each.",
+  "ctas": [
+    {
+      "label": "Back to the Survive a Psycho codes list",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Report a dead code",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "games-list",
+      "title": "Games covered",
+      "body": "The working list lives on the home page for Survive a Psycho. The other games below are the horror codes players search for next; a row turns into its own detail page once its codes pass the same source-and-check-date bar.",
+      "items": [
+        {
+          "title": "What qualifies a game for this list",
+          "body": "A horror or survival Roblox game whose players redeem codes, with announcements of new codes we can trace. Games are added in the order players search for them."
+        }
+      ],
+      "table": {
+        "caption": "Roblox horror games and their codes coverage on this site",
+        "columns": [
+          "Game",
+          "Codes coverage",
+          "Status",
+          "Last checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Survive a Psycho",
+              "Working list on the home page",
+              "working",
+              "2026-12-22"
+            ]
+          },
+          {
+            "cells": [
+              "Survive the Killer",
+              "Detail page in preparation",
+              "unconfirmed",
+              "2026-12-22"
+            ]
+          },
+          {
+            "cells": [
+              "Psycho Infinity",
+              "Not yet covered",
+              "unconfirmed",
+              "2026-12-22"
+            ]
+          },
+          {
+            "cells": [
+              "Shattered Psycho Online",
+              "Not yet covered",
+              "unconfirmed",
+              "2026-12-22"
+            ]
+          },
+          {
+            "cells": [
+              "Survive Zombie Arena",
+              "Not yet covered",
+              "unconfirmed",
+              "2026-12-22"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-22"
+      }
+    },
+    {
+      "id": "how-codes-work",
+      "title": "How Roblox game codes work",
+      "body": "Across Roblox horror games the system is the same: the developer publishes a code, you paste it into the game's codes box, and the game drops the reward into your inventory. The details worth knowing before you hunt for one are below.",
+      "items": [
+        {
+          "title": "Codes expire",
+          "body": "Developers cap most codes by redemption count or end them with the event they celebrated. That is why a code that worked for a friend last week can fail for you today, and why every list here carries a check date. For the full flow, see [how to redeem codes](/) on the home page."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will you add more games besides Survive a Psycho?",
+      "answer": "Yes, one game at a time, starting with the sibling horror games on this list. A game gets a detail page only once its working codes, expired codes and redeem steps can each be sourced and check-dated."
+    },
+    {
+      "question": "Can I use one game's code in another game?",
+      "answer": "No. Codes are issued per game and only work in the game that issued them. A Survive a Psycho code does nothing in Survive the Killer, and the reverse."
+    },
+    {
+      "question": "Why does this site not list every code floating around?",
+      "answer": "Because untraceable codes are usually expired, mistyped, or invented. A code only makes a list here when its announcement can be traced and it passed the weekly check on the date shown."
+    },
+    {
+      "question": "A code on the list failed for me — what now?",
+      "answer": "Report it through the contact page with the code and the date you tried it. If the game rejects it, the code is moved to the expired list at the next check."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://site.example/roblox-codes/",
+        "name": "Roblox Horror Game Codes — Working Lists by Game",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Survive a Psycho Roblox Codes"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will you add more games besides Survive a Psycho?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, one game at a time, starting with the sibling horror games on this list. A game gets a detail page only once its working codes, expired codes and redeem steps can each be sourced and check-dated."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use one game's code in another game?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Codes are issued per game and only work in the game that issued them. A Survive a Psycho code does nothing in Survive the Killer, and the reverse."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does this site not list every code floating around?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because untraceable codes are usually expired, mistyped, or invented. A code only makes a list here when its announcement can be traced and it passed the weekly check on the date shown."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A code on the list failed for me — what now?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Report it through the contact page with the code and the date you tried it. If the game rejects it, the code is moved to the expired list at the next check."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

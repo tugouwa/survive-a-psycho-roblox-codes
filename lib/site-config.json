@@ -1,252 +1,400 @@
 {
-  "title": "Survive a Psycho Roblox Codes",
-  "description": "The unofficial Survive a Psycho code list: every code with its working status and last-checked date. Copy a working code in one tap and redeem free in-game rewards.",
+  "title": "Survive a Psycho Roblox Codes — Working Codes, Checked Weekly",
+  "description": "Working Survive a Psycho codes with a source and a check date on every code, the expired list and how to redeem. Unofficial fan reference, free, no sign-up.",
   "brandName": "Survive a Psycho Roblox Codes",
-  "domain": "survive-a-psycho-roblox-codes.tugouwudi.workers.dev",
+  "domain": "survive-a-psycho-roblox-codes.shipsite-preview.dev",
   "language": "en",
   "locales": [],
   "routes": [
-    {
-      "path": "/",
-      "contentKey": "home",
-      "title": "Survive a Psycho Roblox Codes — Working Codes (December 2026)",
-      "description": "Every working Survive a Psycho code, one per row with its status and last-checked date. Copy a code, redeem it in-game, and get your free spins and rolls.",
-      "index": true,
-      "canonical": "/",
-      "navLabel": "Codes",
-      "role": "home",
-      "routeArchetype": "home_tool",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "4c265f467e487b5f2a915e0abc448f34c5a8af74a288996ff4e00d378c036631",
-      "requiredStates": [
-        "empty",
-        "selected_or_uploaded",
-        "processing",
-        "success",
-        "validation_error",
-        "runtime_error",
-        "reset"
-      ],
-      "requiredActions": [
-        "select_or_upload",
-        "preview_source",
-        "start_or_confirm_processing",
-        "preview_result",
-        "download",
-        "replace_or_reset"
-      ],
-      "copyContractRef": "copy:5b413a6c6678520e3eeb2a85e26a27c9f0733ae47a55e9711f804084e3764824",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-21"
-    },
-    {
-      "path": "/contact/",
-      "contentKey": "contact",
-      "title": "Contact",
-      "description": "Report an expired or broken Survive a Psycho code, send a correction or a new-code tip, or make a privacy request. What to include and when to expect a reply.",
-      "index": false,
-      "canonical": "/contact/",
-      "navLabel": "Contact",
-      "role": "contact",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/contact/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "db2412f59f8b7c8dcc54cb3128190682fa2617a5cbd79059367c29da3031e6b3",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:a8a2949b14fb4249ebb780b873893f1843073ef0e3d4f2e076bf2e28c87df140",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-21"
-    },
-    {
-      "path": "/privacy/",
-      "contentKey": "privacy",
-      "title": "Privacy Policy",
-      "description": "What this site collects, what it never collects, where the work runs, and how to reach the owner about your data.",
-      "index": false,
-      "canonical": "/privacy/",
-      "navLabel": "Privacy",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/privacy/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "6e5259559fa1a418b2c9beac157773abec05ee59da76ce9fc1e5a9c713d1a833",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:887f9cd6cd2fa3d0c60269dc0069a96ca19c0109609fe88bef6409704cbcb93a",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-21"
-    },
-    {
-      "path": "/terms/",
-      "contentKey": "terms",
-      "title": "Terms of Use",
-      "description": "The rules for using this unofficial Survive a Psycho codes site: acceptable use, no warranty on code availability, liability limits, and non-affiliation.",
-      "index": false,
-      "canonical": "/terms/",
-      "navLabel": "Terms",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/terms/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "98698f65a8b37534bd32cc2e4a5c2d173fc82421050af5e40be3b6c2bed9d2a1",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:af2d4e6a596fb5017c20170b427d8ebbcc7b0cfb207bdd25f9c84b41fc71ecb9",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-21"
-    },
-    {
-      "path": "/cookies/",
-      "contentKey": "cookies",
-      "title": "Cookie Policy — Survive a Psycho Roblox Codes",
-      "description": "How Survive a Psycho Roblox Codes uses cookies and local storage, what we never track, and how to control both in your browser.",
-      "index": false,
-      "canonical": "/cookies/",
-      "navLabel": "Cookie Policy — Survive a Psycho Roblox Codes",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/cookies/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "24a14beed4db37c3dc8f54c8f7514f3d9490cdb1f549c3c23f1f9bd2985c3c68",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:d31f3d33b99ff8e936b4c74489b9690b6de1467ae609cd4c336d701f7ed9332f",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-21"
-    }
-  ],
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Survive A Psycho Roblox Codes — Working List, Checked Weekly",
+    "description": "Working Survive a Psycho Roblox codes with a source and a last-checked date, expired codes listed separately, and the redeem steps. Free, no sign-up.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Survive a Psycho Codes",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "9b1d22be28d6f67de25409998124516116567f218a75a8731e9ab265edf34444",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:9099e8465e7ae2cdbd80e66a8b7c13e33dc448943cd148d32d6776110d162624",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-22"
+  },
+  {
+    "path": "/roblox-codes/",
+    "contentKey": "codes-hub",
+    "title": "Survive A Psycho Roblox Codes — More Roblox Horror Game Codes",
+    "description": "Roblox horror game codes in one place: which games this site covers, how codes work, and when they expire. Survive a Psycho and the sibling horror games around it.",
+    "index": true,
+    "canonical": "/roblox-codes/",
+    "navLabel": "More Roblox Codes",
+    "role": "directory",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/roblox-codes/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "35514eea8603a5f861fa089c6463a9ab4c4859998af091db67d7fd034175806c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:c32ecafa5088178dc834dbddf639faefa14686aa59caa850ed9f1a45d7e16f25",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-22"
+  },
+  {
+    "path": "/survive-a-psycho-updates/",
+    "contentKey": "updates-log",
+    "title": "Survive a Psycho Code Update Log — What Changed and When",
+    "description": "Every change to our Survive a Psycho Roblox codes list, dated and explained: new codes added, expired codes pulled, and when each row was last checked.",
+    "index": false,
+    "canonical": "/survive-a-psycho-updates/",
+    "navLabel": "Update Log",
+    "role": "article",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/survive-a-psycho-updates/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b7b55d6d37627da20fefbdf5064d02e757084dda7c5ea29c7f0698c47979e05e",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:1d06487fea1b907d2178e0ce3596bc93b9206b6159f82f5fa9441ab535b97e0b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-22"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact — Report a Dead Survive a Psycho Code",
+    "description": "Found a code on our Survive a Psycho list that no longer works, or spotted a new one? Send it through the form. What to include, and what this site cannot help with.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1855bdefdd222f411c14ec131dab0c478e2bb447d43d419c0608015724663ef9",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:fee3cc177d2adbfbed8e37c4a59d8742c931fbe6c153271311ce2d1bca73d194",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-22"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy — Survive a Psycho Roblox Codes",
+    "description": "What this site collects: the messages you send through the contact form and basic server logs. No accounts, no tracking ads, no sale of data.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d633583f3229aef2caf6d1c17dd1f0c0c7d2db312b41795f7503e41f8c488041",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:64220e84be65ed81dbc504c092bbb0657029599bf1fe915789385d14dd1fb090",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-22"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use — Survive a Psycho Roblox Codes",
+    "description": "Terms for using this unofficial Roblox codes reference: no affiliation with Roblox or the game's developer, codes redeemed at your own discretion, content as-is.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "3d371a2f894db1050c3074536e8d6935257b168010bdd5103413007cba6ae6ba",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:3d779ae72d5447f841049da6812dc104a7783827cc3ba4310a8ca0900a7a6842",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-22"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Notice — Survive a Psycho Roblox Codes",
+    "description": "This site sets no tracking or advertising cookies. Any cookies present are the minimal technical kind needed to serve the pages and remember display choices.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "948593944a620fe1001319c98df7c2f37e9a2d7b374b2edc2350bd866487d48c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c35922227e0100b0e923e9ddeeada903d6336eadef1cb1b16eec64acae5fd0e0",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-22"
+  }
+],
   "nav": [
-    {
-      "label": "Codes",
-      "href": "/"
-    }
-  ],
-  "navGroups": [],
+  {
+    "label": "Codes",
+    "href": "/"
+  }
+],
+  "navGroups": [
+  {
+    "label": "Guides",
+    "items": [
+      {
+        "label": "More Roblox Codes",
+        "href": "/roblox-codes/"
+      },
+      {
+        "label": "Update Log",
+        "href": "/survive-a-psycho-updates/"
+      }
+    ]
+  }
+],
   "navMore": [],
   "design": {
+  "background": "#1c1118",
+  "surface": "#2a1b23",
+  "text": "#f6eef1",
+  "accent": "#ff6b5e",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "one centered 1080px ledger column; the first screen is headl",
+  "navigationModel": "header keeps the brand left and the four links grouped right",
+  "heroComposition": "a single compact Anton line on the night ground, then the le",
+  "radiusFamily": "two levels: 12px on the ledger card and plates, 8px on contr",
+  "buttonGeometry": "one flat coral fill, 8px radius, 44px minimum height; second",
+  "surfaceTreatment": "cards and table rows are solid fills one tone step above the",
+  "backgroundTexture": "none — the deep plum ground is the material; the dashed stam",
+  "dataDisplay": "the codes table is the site's face: stamped chips per row, t",
+  "iconLanguage": "no icon tiles; the only recurring mark is the dashed stamp e",
+  "sectionSequence": [
+    "codes-ledger-tool",
+    "redeem-steps-overview-with-check-strip",
+    "expired-table-fan-plates",
+    "faq",
+    "closing-link-back-to-the-ledger",
+    "footer"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "copy button flips to a green Copied state and back",
+    "tab switch retints rows without a fade-in",
+    "stamp chip appears with a single short settle"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 400,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1080,
+  "colors": {
     "background": "#1c1118",
     "surface": "#2a1b23",
     "text": "#f6eef1",
     "accent": "#ff6b5e",
-    "font": "system-ui, sans-serif"
+    "secondary": "#45d483",
+    "gradient": {
+      "angle": 180,
+      "from": "#371c20",
+      "to": "#602c2d"
+    },
+    "font": "'Atkinson Hyperlegible','Segoe UI',sans-serif",
+    "headingFont": "'Anton','Arial Narrow',sans-serif"
   },
-  "visual": {
-    "layoutArchetype": "one wide ledger board under a single title line; every inner",
-    "navigationModel": "header: brand left, Codes and Contact grouped beside it; eve",
-    "heroComposition": "one compact h1 line in the display face sitting directly on",
-    "radiusFamily": "two levels: 12px on the board, cards and figures; 8px on con",
-    "buttonGeometry": "one flat coral fill, 8px radius, 48px minimum height; second",
-    "surfaceTreatment": "panels and cards are solid fills one tone step above the plu",
-    "backgroundTexture": "none — the deep plum ground is plain; all character lives in",
-    "dataDisplay": "the codes table: code in monospace, reward, stamp-chip statu",
-    "iconLanguage": "no icon tiles; the one recurring mark is the dashed stamp bo",
-    "sectionSequence": [
-      "codes-board",
-      "check-stamp-line",
-      "how-to-redeem",
-      "about-the-game-and-its-plates",
-      "faq",
-      "closing-copy-action",
-      "footer"
-    ],
-    "density": "compact",
-    "motion": "subtle",
-    "motionMotifs": [
-      "a copied row's button flashes Copied for a second, then retu",
-      "tab switches fade rows in 150ms",
-      "the check stamp is static — nothing on this site pulses"
-    ],
-    "typeScale": 1.42,
-    "headingWeight": 400,
-    "headingCase": "none",
-    "contentMeasure": 68,
-    "maxWidth": 1080,
-    "colors": {
-      "background": "#1c1118",
-      "surface": "#2a1b23",
-      "text": "#f6eef1",
-      "accent": "#ff6b5e",
-      "secondary": "#45d483",
-      "gradient": {
-        "angle": 180,
-        "from": "#371c20",
-        "to": "#602c2d"
-      },
-      "font": "'Atkinson Hyperlegible','Segoe UI',sans-serif",
-      "headingFont": "'Anton','Arial Narrow',sans-serif"
-    },
-    "variantDefaults": {
-      "hero": "one compact h1 line in Anton directly on the ground, no lede",
-      "tool": "one bounded board card: check stamp on its top edge, search",
-      "faq": "collapsed, first question open, answers never restate a fact",
-      "actions": "one closing link in the tool's own verb — Copy a working cod"
-    },
-    "aestheticDirection": "stamped quarantine ledger — a codes board stamped like quara",
-    "customDialect": {
-      "space": {
-        "related": 1,
-        "group": 1,
-        "section": 1
-      },
-      "headingTracking": "0.01em",
-      "displayFloorBoost": 1.1,
-      "textureOpacity": 0,
-      "motion": {
-        "duration": 0.8,
-        "distance": 1,
-        "ease": "cubic-bezier(0.3,0,0.2,1)"
-      }
-    },
-    "firstScreenBrief": "",
-    "brandVoice": {
-      "headline": "Checked. Stamped. Redeemable.",
-      "lede": "Every Survive a Psycho code with its working status and the date we checked it — copy one and redeem it in seconds."
-    },
-    "signatureObject": "",
-    "subjectInventory": []
+  "variantDefaults": {
+    "hero": "one compact title line directly on the ground, no lede above",
+    "table": "status stamp and check date mandatory per row; phones reflow",
+    "faq": "collapsed, first question open, answers never restate a fact",
+    "actions": "one closing link in the tool's own verb, back to this page's"
   },
+  "aestheticDirection": "stamped ledger night",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1,
+      "section": 1
+    },
+    "headingTracking": "0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Every code carries its stamp.",
+    "lede": "Working Survive a Psycho codes with a status and a check date on every row — free, no sign-up, unofficial."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
   "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact headline line naming the codes list, nothing abo",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "one bounded ledger card: a dashed check-date stamp and searc",
+        "capability": "codes-board",
+        "motion": "copied rows answer with the button flipping to a green Copie"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "variant": "four plainly numbered steps using the game's own Store and R",
+            "source": "how-to-redeem",
+            "span": 7
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "short plain overview set as reading copy",
+                "source": "game-overview"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "one quiet checked-week line under the overview, restating th",
+                "source": "working-codes-table"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "table",
+            "variant": "true expired table: each dead code its own row with the rewa",
+            "source": "expired-codes",
+            "span": 7,
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "gallery",
+            "variant": "two small fan-drawn ledger plates stacked, captioned, never",
+            "span": 5
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "variant": "collapsed questions, first one open; answers never restate a",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "closing band: one link whose words are the tool's own verb,"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/roblox-codes/": {
     "root": {
       "type": "shell",
       "children": [
@@ -255,20 +403,116 @@
         },
         {
           "type": "hero",
-          "variant": "one compact h1 line on the deep plum ground, the only thing",
+          "variant": "one compact headline naming the hub",
           "emphasis": "lead"
         },
         {
-          "type": "tool",
-          "variant": "one bounded board card filling the first screen: its top edg",
-          "collapse": "stack",
-          "capability": "codes-lookup"
+          "type": "row",
+          "children": [
+            {
+              "type": "cards",
+              "variant": "one card per covered game: fan-drawn mark, coverage line and",
+              "source": "games-list",
+              "span": 8,
+              "collapse": "stack"
+            },
+            {
+              "type": "prose",
+              "variant": "short how-codes-work column beside the cards",
+              "source": "how-codes-work",
+              "span": 4,
+              "collapse": "stack"
+            }
+          ]
         },
         {
-          "type": "statusStrip",
-          "variant": "one quiet line restating the table's own check stamp plus th",
-          "source": "codes-table",
-          "emphasis": "quiet"
+          "type": "actions",
+          "variant": "closing link back to the Survive a Psycho ledger"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/survive-a-psycho-updates/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact headline naming the update log",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "timeline",
+              "variant": "dated entries, newest first, each naming the codes added or",
+              "source": "latest-changes",
+              "span": 7,
+              "collapse": "stack"
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-codes-are-checked",
+                  "collapse": "stack"
+                },
+                {
+                  "type": "statusStrip",
+                  "variant": "quiet strip naming the reward types codes pay",
+                  "source": "what-codes-give"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "where-new-codes-come-from",
+              "span": 7,
+              "collapse": "stack"
+            },
+            {
+              "type": "gallery",
+              "span": 5,
+              "collapse": "stack"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "links onward to the ledger and the hub",
+          "source": "keep-reading"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact headline naming the report form",
+          "emphasis": "lead"
         },
         {
           "type": "row",
@@ -278,32 +522,203 @@
               "span": 7,
               "children": [
                 {
-                  "type": "steps",
-                  "variant": "four plainly numbered steps using the game's own UI labels (",
-                  "source": "how-to-redeem"
+                  "type": "prose",
+                  "source": "what-to-write",
+                  "collapse": "stack"
+                },
+                {
+                  "type": "actions",
+                  "variant": "the working message form as the page's primary surface"
                 }
               ]
+            },
+            {
+              "type": "prose",
+              "source": "what-we-cannot-help",
+              "span": 5,
+              "collapse": "stack"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "short closing note on reply time",
+          "source": "what-to-expect"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact headline",
+          "emphasis": "lead"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "source": "what-we-collect"
+            },
+            {
+              "type": "prose",
+              "source": "what-we-do-not-collect"
+            },
+            {
+              "type": "prose",
+              "source": "removal"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact headline",
+          "emphasis": "lead"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "source": "unofficial"
+            },
+            {
+              "type": "prose",
+              "source": "using-the-site"
+            },
+            {
+              "type": "prose",
+              "source": "no-warranty"
+            },
+            {
+              "type": "prose",
+              "source": "content-rights"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact headline",
+          "emphasis": "lead"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "source": "cookies-used"
+            },
+            {
+              "type": "prose",
+              "source": "third-parties"
+            },
+            {
+              "type": "prose",
+              "source": "managing-cookies"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact headline line naming the codes list, nothing abo",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one bounded ledger card: a dashed check-date stamp and searc",
+          "capability": "codes-board",
+          "motion": "copied rows answer with the button flipping to a green Copie"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "variant": "four plainly numbered steps using the game's own Store and R",
+              "source": "how-to-redeem",
+              "span": 7
             },
             {
               "type": "group",
               "span": 5,
               "children": [
                 {
-                  "type": "media",
-                  "variant": "the fan-made night-corridor plate as an attributed figure wi",
-                  "source": "about-game"
-                },
-                {
                   "type": "prose",
-                  "variant": "what the game is, then the new-codes note with the official",
-                  "source": "about-game"
+                  "variant": "short plain overview set as reading copy",
+                  "source": "game-overview"
                 },
                 {
-                  "type": "gallery",
-                  "variant": "the round in five abstract fan plates, one strip, each capti",
-                  "source": "about-game"
+                  "type": "statusStrip",
+                  "variant": "one quiet checked-week line under the overview, restating th",
+                  "source": "working-codes-table"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "table",
+              "variant": "true expired table: each dead code its own row with the rewa",
+              "source": "expired-codes",
+              "span": 7,
+              "mobilePresentation": "cards"
+            },
+            {
+              "type": "gallery",
+              "variant": "two small fan-drawn ledger plates stacked, captioned, never",
+              "span": 5
             }
           ]
         },
@@ -314,567 +729,274 @@
         },
         {
           "type": "actions",
-          "variant": "closing band: one primary link whose words are the board's o"
+          "variant": "closing band: one link whose words are the tool's own verb,"
         },
         {
           "type": "footer"
         }
       ]
     }
-  },
-  "routeCompositions": {
-    "/contact/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "variant": "one compact h1 line — Contact — with the one-line reach-us s",
-            "emphasis": "lead"
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "cards",
-                    "variant": "the three message kinds as plain cards, no icon tiles",
-                    "source": "what-to-write"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 5,
-                "sticky": true,
-                "children": [
-                  {
-                    "type": "prose",
-                    "variant": "a quiet aside card naming what belongs with official Roblox",
-                    "source": "what-we-cannot-help"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/privacy/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "variant": "one compact h1 line — Privacy Policy — with the page's openi",
-            "emphasis": "lead"
-          },
-          {
-            "type": "prose",
-            "variant": "reading column with its items set inside",
-            "source": "data-we-handle"
-          },
-          {
-            "type": "prose",
-            "variant": "reading column, the contact link inline",
-            "source": "retention-rights"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/terms/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "variant": "one compact h1 line — Terms of Use — with its opening senten",
-            "emphasis": "lead"
-          },
-          {
-            "type": "prose",
-            "variant": "reading column with its items set inside",
-            "source": "acceptable-use"
-          },
-          {
-            "type": "prose",
-            "variant": "reading column with its items set inside",
-            "source": "non-affiliation"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/cookies/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "variant": "one compact h1 line — Cookie Policy — with its opening sente",
-            "emphasis": "lead"
-          },
-          {
-            "type": "prose",
-            "variant": "reading column with its items set inside",
-            "source": "what-we-store"
-          },
-          {
-            "type": "steps",
-            "variant": "the two clear-data steps as plainly numbered step cards",
-            "source": "controlling-cookies"
-          },
-          {
-            "type": "prose",
-            "variant": "reading column",
-            "source": "third-parties"
-          },
-          {
-            "type": "prose",
-            "variant": "reading column, link to the contact form inline",
-            "source": "questions"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "variant": "one compact h1 line on the deep plum ground, the only thing",
-            "emphasis": "lead"
-          },
-          {
-            "type": "tool",
-            "variant": "one bounded board card filling the first screen: its top edg",
-            "collapse": "stack",
-            "capability": "codes-lookup"
-          },
-          {
-            "type": "statusStrip",
-            "variant": "one quiet line restating the table's own check stamp plus th",
-            "source": "codes-table",
-            "emphasis": "quiet"
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "steps",
-                    "variant": "four plainly numbered steps using the game's own UI labels (",
-                    "source": "how-to-redeem"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "media",
-                    "variant": "the fan-made night-corridor plate as an attributed figure wi",
-                    "source": "about-game"
-                  },
-                  {
-                    "type": "prose",
-                    "variant": "what the game is, then the new-codes note with the official",
-                    "source": "about-game"
-                  },
-                  {
-                    "type": "gallery",
-                    "variant": "the round in five abstract fan plates, one strip, each capti",
-                    "source": "about-game"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "faq",
-            "variant": "collapsed questions, first one open; answers never restate a",
-            "source": "faq"
-          },
-          {
-            "type": "actions",
-            "variant": "closing band: one primary link whose words are the board's o"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    }
-  },
+  }
+},
   "capabilities": [
-    {
-      "id": "codes-lookup",
-      "title": "Codes board",
-      "summary": "Search and filter the Survive a Psycho codes table; every row keeps its status, reward, check date and source, and offers one-tap copy.",
-      "operation": "dataset-query",
-      "params": {
-        "source": "codes-table",
-        "pageSize": 25
-      },
-      "execution": "client",
-      "privacy": "in-browser",
-      "privacyNote": "Nothing is uploaded; the search and copy happen on the device.",
-      "inputs": [
-        {
-          "id": "query",
-          "kind": "text",
-          "label": "Search codes",
-          "placeholder": "Type a code or a reward"
-        }
+  {
+    "id": "codes-board",
+    "title": "Codes board",
+    "summary": "Search, filter and copy every Survive a Psycho code from the checked table, with a status stamp on each row",
+    "operation": "dataset-query",
+    "params": {
+      "source": "working-codes-table",
+      "pageSize": 25,
+      "searchColumns": [
+        "0",
+        "1"
       ],
-      "outputs": [
-        {
-          "kind": "table",
-          "label": "Matching codes"
-        }
-      ],
-      "states": {
-        "idle": "Working tab active, five working rows on the board, check stamp visible",
-        "working": "instant — the board filters as the visitor types, no spinner",
-        "success": "matching rows shown with their stamps and copy buttons; copy flashes Copied in p",
-        "error": "a filter or search with no matches shows one quiet line — No code matches that — with a link back to all codes",
-        "empty": "not reachable: the board always ships with the full table preloaded"
-      },
-      "validation": [
-        {
-          "id": "case-note",
-          "rule": "codes are case-sensitive",
-          "message": "Codes are case-sensitive — copy them exactly."
-        }
-      ],
-      "limits": {
-        "maxInputBytes": 1024,
-        "notes": "whole table ships in the page; everything runs in the visitor's browser"
-      },
-      "telemetry": [
-        "task-start",
-        "task-complete",
-        "code-report"
-      ]
-    }
-  ],
-  "toolSpecs": [],
-  "runtimeRequirements": {
-    "requiresCapability": true,
-    "requiredCapabilityOperations": [
-      "dataset-query"
+      "statusFilter": true
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "no input leaves the page",
+    "inputs": [
+      {
+        "id": "search",
+        "kind": "text",
+        "label": "Search a code or reward"
+      }
     ],
-    "requiresAuth": false,
-    "requiresBilling": false
-  },
+    "outputs": [
+      {
+        "kind": "table",
+        "label": "Codes with status stamp, reward and copy button"
+      }
+    ],
+    "states": {
+      "idle": "Working tab active with the counted list rendered, check-date stamp visible",
+      "working": "instant local filter, no spinner needed",
+      "success": "filtered rows shown, tab counts update, copy button flips to Copied",
+      "error": "none — static dataset, no network",
+      "empty": "search with no match shows a quiet no-match line and a clear-search link"
+    },
+    "validation": [
+      {
+        "id": "no-empty-query",
+        "rule": "empty search shows the full list",
+        "message": "The full list is shown until you type"
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 1024,
+      "notes": "all filtering runs in the visitor's browser over the frozen table"
+    },
+    "telemetry": [
+      "code-copy"
+    ]
+  }
+],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":false,"requiresBilling":false},
   "publicSalesAllowed": false,
-  "runtimePrivacy": {
-    "analytics": "aggregate",
-    "requiresConsent": false
-  },
-  "demandSelectionHash": "76b19aad6eff0a3f8ac05945e2503eb9f82bed5a781313b470ea9b3e6e10dadb",
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "31b40dd4323c30258e22b80a9d02a5a09e90074f027f1a00620215a565e8553d",
   "assetPlan": [
-    {
-      "path": "/images/site-atmosphere.png",
-      "subject": "atmospheric scene matching the committed aesthetic register",
-      "purpose": "",
-      "alt": "atmospheric background scene",
-      "source": "https://images.pexels.com/photos/7943507/pexels-photo-7943507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-      "sourcePage": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/",
-      "license": "pexels-license",
-      "attribution": "Nicola Barts via Pexels",
-      "kind": "decorative",
-      "role": "atmospheric-background",
-      "route": null,
-      "sectionId": null,
-      "recordKey": null,
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/spins4delay.svg",
-      "subject": "SPINS4DELAY",
-      "purpose": "",
-      "alt": "SPINS4DELAY",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "spins4delay",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/emotes4delay.svg",
-      "subject": "EMOTES4DELAY",
-      "purpose": "",
-      "alt": "EMOTES4DELAY",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "emotes4delay",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/skins4delay.svg",
-      "subject": "SKINS4DELAY",
-      "purpose": "",
-      "alt": "SKINS4DELAY",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "skins4delay",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/wheel4delay.svg",
-      "subject": "WHEEL4DELAY",
-      "purpose": "",
-      "alt": "WHEEL4DELAY",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "wheel4delay",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/mb4delay.svg",
-      "subject": "MB4DELAY",
-      "purpose": "",
-      "alt": "MB4DELAY",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "mb4delay",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/spins4you.svg",
-      "subject": "SPINS4YOU",
-      "purpose": "",
-      "alt": "SPINS4YOU",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "spins4you",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/emotes4you.svg",
-      "subject": "EMOTES4YOU",
-      "purpose": "",
-      "alt": "EMOTES4YOU",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "emotes4you",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/skins4you.svg",
-      "subject": "SKINS4YOU",
-      "purpose": "",
-      "alt": "SKINS4YOU",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "skins4you",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/wheel4you.svg",
-      "subject": "WHEEL4YOU",
-      "purpose": "",
-      "alt": "WHEEL4YOU",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "wheel4you",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/prepare4update.svg",
-      "subject": "PREPARE4UPDATE",
-      "purpose": "",
-      "alt": "PREPARE4UPDATE",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "prepare4update",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/thanks4playing.svg",
-      "subject": "THANKS4PLAYING",
-      "purpose": "",
-      "alt": "THANKS4PLAYING",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "thanks4playing",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    }
-  ],
-  "recipeCss": ":root{\n  --background:#1c1118; --surface:#2a1b23; --surface-alt:#332029;\n  --text:#f6eef1; --muted:#c9aeb8; --accent:#ff6b5e; --on-accent:#2a0f0e;\n  --ok:#45d483; --warn:#ffb454; --dead:#e3b6bf; --line:#4a2f3a;\n  --radius:12px; --radius-s:8px;\n  --display:'Anton','Arial Narrow',sans-serif; --body:'Atkinson Hyperlegible','Segoe UI',sans-serif;\n}\nhtml{background:var(--background);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6;}\nh1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.01em;color:var(--text);}\n \n \n \n \n \n@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}",
+  {
+    "path": "/images/site-atmosphere.png",
+    "subject": "A young player leaning over a dark table arranging dotted game tiles by lamplight",
+    "purpose": "",
+    "alt": "A young player in a pale green shirt leans over a dark table, arranging dotted game tiles under lamplight",
+    "source": "https://images.pexels.com/photos/7943507/pexels-photo-7943507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/",
+    "license": "pexels-license",
+    "attribution": "Nicola Barts via Pexels",
+    "kind": "decorative",
+    "role": "atmospheric-background",
+    "route": null,
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "set low on an inner route as a dimmed full-bleed band under a plum scrim, so it reads as the quiet room the player sits in, never as a hero"
+  },
+  {
+    "path": "/images/entities/no-confirmed-code-at-the-last-check.svg",
+    "subject": "No confirmed code at the last check",
+    "purpose": "",
+    "alt": "No confirmed code at the last check",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "No confirmed code at the last check",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/survive-a-psycho.svg",
+    "subject": "Survive a Psycho",
+    "purpose": "",
+    "alt": "Survive a Psycho",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Survive a Psycho",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/survive-the-killer.svg",
+    "subject": "Survive the Killer",
+    "purpose": "",
+    "alt": "Survive the Killer",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Survive the Killer",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/psycho-infinity.svg",
+    "subject": "Psycho Infinity",
+    "purpose": "",
+    "alt": "Psycho Infinity",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Psycho Infinity",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/shattered-psycho-online.svg",
+    "subject": "Shattered Psycho Online",
+    "purpose": "",
+    "alt": "Shattered Psycho Online",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Shattered Psycho Online",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/survive-zombie-arena.svg",
+    "subject": "Survive Zombie Arena",
+    "purpose": "",
+    "alt": "Survive Zombie Arena",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Survive Zombie Arena",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/2026-12-22.svg",
+    "subject": "2026-12-22",
+    "purpose": "",
+    "alt": "2026-12-22",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "2026-12-22",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#1c1118;--surface:#2a1b23;--surface-alt:#332029;--text:#f6eef1;--muted:#cdb6bf;--accent:#ff6b5e;--accent-hover:#ff827a;--accent-active:#e8584c;--on-accent:#2a0f0e;--working:#45d483;--expired:#e3b6bf;--unconfirmed:#ffb454;--line:#a06a80;--radius:12px;--radius-ctl:8px;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--heading:'Anton','Arial Narrow',sans-serif;}\nhtml{background:var(--background);}\nbody{background:var(--background);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.65;}\nh1,h2,h3{font-family:var(--heading);font-weight:400;letter-spacing:.01em;line-height:1.1;}\nss-header-row,nav{flex-wrap:wrap;}\n.stamp{display:inline-flex;align-items:center;gap:8px;border:2px dashed var(--accent);color:var(--accent);border-radius:var(--radius-ctl);padding:6px 12px;font-weight:700;font-size:.85rem;}\n.chip{display:inline-block;border:2px dashed currentColor;border-radius:6px;padding:3px 10px;font-weight:700;font-size:.8rem;}\n.chip.working{color:var(--working);}.chip.expired{color:var(--expired);}.chip.unconfirmed{color:var(--unconfirmed);}\n.copy-btn{background:var(--accent);color:var(--on-accent);border:none;border-radius:var(--radius-ctl);font:inherit;font-weight:700;padding:9px 16px;min-height:44px;cursor:pointer;}\n.copy-btn:hover{background:var(--accent-hover);}\n.copy-btn:active{background:var(--accent-active);}\n.copy-btn:focus-visible{outline:2px solid var(--unconfirmed);outline-offset:2px;}\n.copy-btn[data-copied=\"1\"]{background:var(--working);color:#08130c;}\n.tab{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:var(--radius-ctl);font:inherit;font-weight:700;min-height:44px;padding:8px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;}\n.tab:hover{background:var(--accent);color:var(--on-accent);border-color:var(--accent);}\n.tab:active{background:var(--accent-active);color:var(--on-accent);border-color:var(--accent-active);}\n.tab:focus-visible{outline:2px solid var(--unconfirmed);outline-offset:2px;}\n.tab[aria-selected=\"true\"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent);}\ninput,select,textarea{background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius-ctl);color:var(--text);font:inherit;padding:10px 14px;min-height:44px;box-sizing:border-box;width:100%;}\ninput:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--unconfirmed);outline-offset:1px;}\ninput::placeholder,textarea::placeholder{color:var(--muted);}\na{color:var(--accent);}\n.tr.expired .code-txt{color:var(--muted);text-decoration:line-through;}\n.code-txt{font-weight:700;letter-spacing:.04em;}\n.faq details{padding:6px 0;}\n.faq summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;}\n.closing{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--on-accent);border-radius:var(--radius-ctl);font-weight:700;text-decoration:none;padding:14px 26px;min-height:48px;}\n.closing:hover{background:var(--accent-hover);}\n.closing:active{background:var(--accent-active);}\n.closing:focus-visible{outline:2px solid var(--unconfirmed);outline-offset:2px;}\n@media(max-width:700px){\n.codes thead{display:none;}\n.codes tr{display:block;background:var(--surface);border-radius:var(--radius);padding:6px 14px;margin:10px 0;}\n.codes td{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;}\n.codes td::before{content:attr(data-label);font-size:.7rem;color:var(--muted);}\n.tabs{flex-direction:row;}\n.tabs .tab{flex:1;}\n}\n@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-    "executableCapabilityIds": [
-      "codes-lookup"
-    ],
-    "authE2E": false,
-    "billingE2E": false,
-    "backendMode": "WORKER_REQUIRED"
-  },
-  "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap",
-    "https://fonts.googleapis.com/css2?family=Anton&display=swap"
+  "executableCapabilityIds": [
+    "codes-board"
   ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Anton&display=swap"],
   "ogImage": "/images/site-atmosphere.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-    {
-      "title": "Codes",
-      "links": [
-        {
-          "label": "Working codes",
-          "href": "/"
-        }
-      ]
-    },
-    {
-      "title": "Trust",
-      "links": [
-        {
-          "label": "Contact",
-          "href": "/contact/"
-        },
-        {
-          "label": "Privacy Policy",
-          "href": "/privacy/"
-        },
-        {
-          "label": "Terms of Use",
-          "href": "/terms/"
-        },
-        {
-          "label": "Cookie Policy",
-          "href": "/cookies/"
-        }
-      ]
-    }
-  ],
-  "footerNote": "Survive a Psycho Roblox Codes is an unofficial fan site, run independently by its owner and not affiliated with, endorsed by or sponsored by Roblox or the game's developers. All game names belong to their owners.",
-  "analyticsTags": {
-    "ga4": "G-PGX74L2RFS"
+  {
+    "title": "Codes",
+    "links": [
+      {
+        "label": "Survive a Psycho Codes",
+        "href": "/"
+      },
+      {
+        "label": "More Roblox Codes",
+        "href": "/roblox-codes/"
+      },
+      {
+        "label": "Update Log",
+        "href": "/survive-a-psycho-updates/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
   }
+],
+  "footerNote": "Unofficial fan site, run independently by its owner — not affiliated with, endorsed by, or sponsored by Roblox or the developers of Survive a Psycho. Reach us any time through the contact page."
 }

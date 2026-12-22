@@ -1,37 +1,35 @@
 {
-  "title": "Terms of Use",
-  "description": "The rules for using this unofficial Survive a Psycho codes site: acceptable use, no warranty on code availability, liability limits, and non-affiliation.",
+  "title": "Terms of Use — Survive a Psycho Roblox Codes",
+  "description": "Terms for using this unofficial Roblox codes reference: no affiliation with Roblox or the game's developer, codes redeemed at your own discretion, content as-is.",
   "h1": "Terms of Use",
-  "heroText": "By using this site you accept these terms. The short version: use it honestly, and do not treat the codes table as a guarantee.",
+  "heroText": "By using this site you agree to the terms below. They are short because the site is simple: it publishes a codes list and nothing else.",
   "ctas": [],
   "sections": [
     {
-      "id": "acceptable-use",
-      "title": "Acceptable use",
-      "body": "Use the site for its purpose: reading the codes table and reporting corrections. Do not scrape it in bulk, attempt to break it, or submit false reports through the contact form.",
-      "items": [
-        {
-          "title": "No guarantees on codes",
-          "body": "Codes are checked in good faith and dated, but they come from the game's developer and expire without notice. The site provides the table as it stands, with no warranty that any code still works when you try it, and it is not liable for what happens in your game account."
-        }
-      ]
+      "id": "unofficial",
+      "title": "Unofficial fan reference",
+      "body": "Survive a Psycho Roblox Codes is an independent, unofficial fan site. It is not affiliated with, sponsored by, or endorsed by Roblox Corporation or the developers of Survive a Psycho. Roblox and the game's name are used descriptively to identify the subject of the codes; the game developer's logo and wordmark are not used as this site's brand."
     },
     {
-      "id": "non-affiliation",
-      "title": "Independence and non-affiliation",
-      "body": "This is an unofficial fan site run independently by its owner. It is not affiliated with, endorsed by, or sponsored by Roblox, the developers of Survive a Psycho, or any brand named on it. All game names are used to describe the game and its codes, and rights belong to their owners.",
-      "items": [
-        {
-          "title": "Termination of access",
-          "body": "The owner may block access from anyone who breaks these terms, without notice."
-        }
-      ]
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "The codes list is provided for personal, non-commercial use. Codes are created and controlled by the game's developer, who may change or retire them at any time; redeeming a code is done in the game at your own discretion, and the site makes no guarantee that any code still works at the moment you read it."
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The site and its content are provided as-is, without warranty of any kind. The site never asks for your Roblox password or account credentials, and any page or message that does is not from this site."
+    },
+    {
+      "id": "content-rights",
+      "title": "Site content",
+      "body": "The site's own text may be linked to and quoted with attribution. Game names, artwork and screenshots belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Terms of Use",
+    "@type": "Article",
+    "headline": "Terms of Use",
     "publisher": {
       "@type": "Organization",
       "name": "Survive a Psycho Roblox Codes"

@@ -1,0 +1,118 @@
+{
+  "title": "Survive a Psycho Code Update Log — What Changed and When",
+  "description": "Every change to our Survive a Psycho Roblox codes list, dated and explained: new codes added, expired codes pulled, and when each row was last checked.",
+  "h1": "Survive a Psycho Code Update Log",
+  "heroText": "This log records every change to the Survive a Psycho Roblox codes list on our home page: new codes added, expired codes removed, and the date each row was last checked. If a code stopped working for you, the log tells you whether the list has already caught it.",
+  "ctas": [
+    {
+      "label": "See the working codes list",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Report a dead code",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "latest-changes",
+      "title": "Latest changes",
+      "body": "Newest first. Each entry is dated the day the list was edited, and every row in the working codes table was re-checked at the same time.",
+      "table": {
+        "caption": "Update log — changes to the Survive a Psycho codes list",
+        "columns": [
+          "Date",
+          "What changed"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "2026-12-22",
+              "Working codes list first published. Every listed code was entered in-game and confirmed working before it went on the list."
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-22"
+      }
+    },
+    {
+      "id": "how-codes-are-checked",
+      "title": "How codes are checked",
+      "body": "A code earns a spot on the list only after it is redeemed successfully in the game. Expired codes are moved to the expired section with the date they stopped working, so you can see at a glance what not to bother typing.",
+      "steps": [
+        {
+          "title": "Enter the code in-game",
+          "body": "The code is redeemed through the game's own redemption screen, exactly the way a player does it."
+        },
+        {
+          "title": "Confirm the reward lands",
+          "body": "A code only counts as working when the in-game currency or free reward actually arrives in the account that redeemed it."
+        },
+        {
+          "title": "Re-check on a schedule",
+          "body": "The whole list is re-checked weekly, and immediately after a game update, because developer updates are the usual moment old Roblox codes die."
+        },
+        {
+          "title": "Log the change",
+          "body": "Anything that changed — a new code added, an expired code pulled — gets a dated entry in the table above."
+        }
+      ]
+    },
+    {
+      "id": "what-codes-give",
+      "title": "What the codes give",
+      "body": "Survive a Psycho codes are handed out by the game's developer and typically grant in-game currency or other free rewards that help you survive longer against the psycho. Rewards from a single code are applied once per account, and a code cannot be redeemed twice.",
+      "image": {
+        "src": "/images/site-atmosphere.png",
+        "alt": "A young player absorbed in a game on a screen, the moment most players go looking for new codes",
+        "credit": "Nicola Barts via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/"
+      }
+    },
+    {
+      "id": "where-new-codes-come-from",
+      "title": "Where new codes come from",
+      "body": "Developers of Roblox horror games like this one drop new codes at milestones, seasonal events and updates, and usually announce them first in the game's official Discord. When a drop is confirmed, it goes on the home page list and a dated entry appears here. Code expiration is often silent: a code simply stops working without any in-game notice, which is why the weekly re-check matters more than the announcement.",
+      "items": [
+        {
+          "title": "Milestones",
+          "body": "Like counts and visit goals are the most common trigger for a new code drop."
+        },
+        {
+          "title": "Updates and events",
+          "body": "A game update or seasonal event often arrives with a code for everyone who logs in."
+        },
+        {
+          "title": "Official Discord",
+          "body": "The developer's Discord server is where codes surface first; we list them here once they are confirmed in-game."
+        }
+      ]
+    },
+    {
+      "id": "keep-reading",
+      "title": "More code lists",
+      "body": "Playing other horror games too? Our [Roblox horror games codes hub](/roblox-codes/) tracks working codes for each one, checked the same way. The game's own [home page](/) holds the full Survive a Psycho list, and the [update log contact form](/contact/) is where a dead code gets reported."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How often does this log update?",
+      "answer": "Whenever the codes list changes, and the full list is re-checked weekly. Each change gets a dated entry at the top of the log, and the home page's last checked date moves with it. If nothing appears here, no code was added or expired since the entry above."
+    },
+    {
+      "question": "A code on the list did not work for me. What now?",
+      "answer": "Check the log first: if the code has not been marked expired yet, report it through our contact page with the code text and the date you tried it. We re-test reported codes before pulling them, so a typo or an already-redeemed account can be ruled out too."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Survive a Psycho Code Update Log",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Survive a Psycho Roblox Codes"
+    }
+  }
+}

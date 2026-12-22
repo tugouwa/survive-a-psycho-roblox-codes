@@ -4,59 +4,61 @@ import { run as datasetQuery } from "./capability-ops/dataset-query";
 
 export const capabilityContracts: CapabilityContract[] = [
   {
-    "id": "codes-lookup",
+    "id": "codes-board",
     "title": "Codes board",
-    "summary": "Search and filter the Survive a Psycho codes table; every row keeps its status, reward, check date and source, and offers one-tap copy.",
+    "summary": "Search, filter and copy every Survive a Psycho code from the checked table, with a status stamp on each row",
     "operation": "dataset-query",
     "params": {
-      "source": "codes-table",
-      "pageSize": 25
+      "source": "working-codes-table",
+      "pageSize": 25,
+      "searchColumns": [
+        "0",
+        "1"
+      ],
+      "statusFilter": true
     },
     "execution": "client",
     "privacy": "in-browser",
-    "privacyNote": "Nothing is uploaded; the search and copy happen on the device.",
+    "privacyNote": "no input leaves the page",
     "inputs": [
       {
-        "id": "query",
+        "id": "search",
         "kind": "text",
-        "label": "Search codes",
-        "placeholder": "Type a code or a reward"
+        "label": "Search a code or reward"
       }
     ],
     "outputs": [
       {
         "kind": "table",
-        "label": "Matching codes"
+        "label": "Codes with status stamp, reward and copy button"
       }
     ],
     "states": {
-      "idle": "Working tab active, five working rows on the board, check stamp visible",
-      "working": "instant — the board filters as the visitor types, no spinner",
-      "success": "matching rows shown with their stamps and copy buttons; copy flashes Copied in p",
-      "error": "a filter or search with no matches shows one quiet line — No code matches that — with a link back to all codes",
-      "empty": "not reachable: the board always ships with the full table preloaded"
+      "idle": "Working tab active with the counted list rendered, check-date stamp visible",
+      "working": "instant local filter, no spinner needed",
+      "success": "filtered rows shown, tab counts update, copy button flips to Copied",
+      "error": "none — static dataset, no network",
+      "empty": "search with no match shows a quiet no-match line and a clear-search link"
     },
     "validation": [
       {
-        "id": "case-note",
-        "rule": "codes are case-sensitive",
-        "message": "Codes are case-sensitive — copy them exactly."
+        "id": "no-empty-query",
+        "rule": "empty search shows the full list",
+        "message": "The full list is shown until you type"
       }
     ],
     "limits": {
       "maxInputBytes": 1024,
-      "notes": "whole table ships in the page; everything runs in the visitor's browser"
+      "notes": "all filtering runs in the visitor's browser over the frozen table"
     },
     "telemetry": [
-      "task-start",
-      "task-complete",
-      "code-report"
+      "code-copy"
     ]
   }
 ];
 
 export const capabilityRunners: Record<string, CapabilityRunner> = {
-  "codes-lookup": datasetQuery,
+  "codes-board": datasetQuery,
 };
 
 export function capabilityById(id?: string): CapabilityContract | undefined {
